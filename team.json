@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-27 14:51 UTC",
+  "generated": "2026-11-28 14:00 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -4585,6 +4585,12 @@
             "url": "https://github.com/saalfeldlab/n5/issues/229"
           },
           {
+            "number": 235,
+            "repo": "saalfeldlab/n5",
+            "title": "Support bool data type",
+            "url": "https://github.com/saalfeldlab/n5/issues/235"
+          },
+          {
             "number": 5,
             "repo": "saalfeldlab/n5-blosc",
             "title": "macOS M1 aarch64 support",
@@ -5005,6 +5011,12 @@
             "url": "https://github.com/saalfeldlab/n5-zarr/issues/84"
           },
           {
+            "number": 105,
+            "repo": "saalfeldlab/n5-zarr",
+            "title": "Support bool data type",
+            "url": "https://github.com/saalfeldlab/n5-zarr/issues/105"
+          },
+          {
             "number": 8,
             "repo": "saalfeldlab/bigwarp",
             "title": "Allow different spot colors for each viewer",
@@ -5271,8 +5283,8 @@
         ]
       },
       "reviewer_prs": 40,
-      "support_issues": 253,
-      "total": 335
+      "support_issues": 255,
+      "total": 337
     },
     {
       "component_count": 1,
@@ -7300,6 +7312,12 @@
             "url": "https://github.com/saalfeldlab/n5/issues/229"
           },
           {
+            "number": 235,
+            "repo": "saalfeldlab/n5",
+            "title": "Support bool data type",
+            "url": "https://github.com/saalfeldlab/n5/issues/235"
+          },
+          {
             "number": 17,
             "repo": "saalfeldlab/n5-aws-s3",
             "title": "Usage of N5Exception.N5IOException",
@@ -7544,6 +7562,12 @@
             "repo": "saalfeldlab/n5-zarr",
             "title": "Writing a zarr with a translated image creates a broken zarr.",
             "url": "https://github.com/saalfeldlab/n5-zarr/issues/84"
+          },
+          {
+            "number": 105,
+            "repo": "saalfeldlab/n5-zarr",
+            "title": "Support bool data type",
+            "url": "https://github.com/saalfeldlab/n5-zarr/issues/105"
           },
           {
             "number": 8,
@@ -7806,8 +7830,8 @@
         ]
       },
       "reviewer_prs": 18,
-      "support_issues": 106,
-      "total": 138
+      "support_issues": 108,
+      "total": 140
     },
     {
       "component_count": 6,
