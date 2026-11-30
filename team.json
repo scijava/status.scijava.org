@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29 14:02 UTC",
+  "generated": "2026-11-30 16:43 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -8137,7 +8137,7 @@
       "dev_name": "Curtis Rueden",
       "dev_url": "https://imagej.net/people/ctrueden",
       "developer_features": 107,
-      "maintainer_releases": 179,
+      "maintainer_releases": 178,
       "popups": {
         "components": [
           {
@@ -10451,10 +10451,6 @@
           {
             "ga": "org.janelia:H5J_Loader_Plugin",
             "url": "https://github.com/fiji/H5J_Loader_Plugin"
-          },
-          {
-            "ga": "org.morphonets:SNT",
-            "url": "https://github.com/morphonets/SNT"
           },
           {
             "ga": "org.scijava:app-launcher",
@@ -20252,7 +20248,7 @@
       },
       "reviewer_prs": 79,
       "support_issues": 1459,
-      "total": 1940
+      "total": 1939
     },
     {
       "component_count": 1,
@@ -26913,12 +26909,12 @@
     },
     {
       "component_count": 3,
-      "debugger_bugs": 1,
+      "debugger_bugs": 2,
       "dev_id": "tferr",
       "dev_name": "Tiago Ferreira",
       "dev_url": "https://imagej.net/people/tferr",
       "developer_features": 7,
-      "maintainer_releases": 1,
+      "maintainer_releases": 0,
       "popups": {
         "components": [
           {
@@ -26940,6 +26936,12 @@
             "repo": "morphonets/SNT",
             "title": "Unable to use sciview",
             "url": "https://github.com/morphonets/SNT/issues/245"
+          },
+          {
+            "number": 353,
+            "repo": "morphonets/SNT",
+            "title": "NEW SNT v5.0.90 Split Tree at Active Node not working",
+            "url": "https://github.com/morphonets/SNT/issues/353"
           }
         ],
         "developer_features": [
@@ -26986,12 +26988,7 @@
             "url": "https://github.com/morphonets/SNT/issues/266"
           }
         ],
-        "maintainer_releases": [
-          {
-            "ga": "org.morphonets:SNT",
-            "url": "https://github.com/morphonets/SNT"
-          }
-        ],
+        "maintainer_releases": [],
         "reviewer_prs": [],
         "support_issues": [
           {
@@ -27065,12 +27062,18 @@
             "repo": "morphonets/SNT",
             "title": "DelineationsManager: Loading of large masks (labels image) could stall the EDT",
             "url": "https://github.com/morphonets/SNT/issues/346"
+          },
+          {
+            "number": 353,
+            "repo": "morphonets/SNT",
+            "title": "NEW SNT v5.0.90 Split Tree at Active Node not working",
+            "url": "https://github.com/morphonets/SNT/issues/353"
           }
         ]
       },
       "reviewer_prs": 0,
-      "support_issues": 12,
-      "total": 21
+      "support_issues": 13,
+      "total": 22
     },
     {
       "component_count": 18,
