@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30 16:58 UTC",
+  "generated": "2026-12-01 23:38 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -670,6 +670,10 @@
         ],
         "maintainer_releases": [
           {
+            "ga": "net.imglib2:imglib2",
+            "url": "https://github.com/imglib/imglib2"
+          },
+          {
             "ga": "net.imglib2:imglib2-algorithm",
             "url": "https://github.com/imglib/imglib2-algorithm"
           },
@@ -696,10 +700,6 @@
           {
             "ga": "net.imglib2:imglib2-roi",
             "url": "https://github.com/imglib/imglib2-roi"
-          },
-          {
-            "ga": "net.preibisch:multiview-reconstruction",
-            "url": "https://github.com/JaneliaSciComp/multiview-reconstruction"
           },
           {
             "ga": "sc.fiji:Descriptor_based_registration",
@@ -736,12 +736,6 @@
             "repo": "imglib/imglib2",
             "title": "RealRandomAccessible: extend RandomAccessible",
             "url": "https://github.com/imglib/imglib2/pull/378"
-          },
-          {
-            "number": 388,
-            "repo": "imglib/imglib2",
-            "title": "feat: reshape transform and view",
-            "url": "https://github.com/imglib/imglib2/pull/388"
           },
           {
             "number": 83,
@@ -2691,9 +2685,9 @@
           }
         ]
       },
-      "reviewer_prs": 23,
+      "reviewer_prs": 22,
       "support_issues": 305,
-      "total": 351
+      "total": 350
     },
     {
       "component_count": 8,
@@ -3157,7 +3151,7 @@
       "dev_name": "Stephan Saalfeld",
       "dev_url": "https://imagej.net/User:Saalfeld",
       "developer_features": 18,
-      "maintainer_releases": 20,
+      "maintainer_releases": 21,
       "popups": {
         "components": [
           {
@@ -3431,6 +3425,10 @@
             "url": "https://github.com/saalfeldlab/jitk-tps"
           },
           {
+            "ga": "net.imglib2:imglib2",
+            "url": "https://github.com/imglib/imglib2"
+          },
+          {
             "ga": "net.imglib2:imglib2-algorithm",
             "url": "https://github.com/imglib/imglib2-algorithm"
           },
@@ -3555,12 +3553,6 @@
             "repo": "imglib/imglib2",
             "title": "RealRandomAccessible: extend RandomAccessible",
             "url": "https://github.com/imglib/imglib2/pull/378"
-          },
-          {
-            "number": 388,
-            "repo": "imglib/imglib2",
-            "title": "feat: reshape transform and view",
-            "url": "https://github.com/imglib/imglib2/pull/388"
           },
           {
             "number": 83,
@@ -4591,6 +4583,12 @@
             "url": "https://github.com/saalfeldlab/n5/issues/235"
           },
           {
+            "number": 236,
+            "repo": "saalfeldlab/n5",
+            "title": "Recommended way to encode spatial transforms for N5 data?",
+            "url": "https://github.com/saalfeldlab/n5/issues/236"
+          },
+          {
             "number": 5,
             "repo": "saalfeldlab/n5-blosc",
             "title": "macOS M1 aarch64 support",
@@ -5282,9 +5280,9 @@
           }
         ]
       },
-      "reviewer_prs": 40,
-      "support_issues": 255,
-      "total": 337
+      "reviewer_prs": 39,
+      "support_issues": 256,
+      "total": 338
     },
     {
       "component_count": 1,
@@ -7318,6 +7316,12 @@
             "url": "https://github.com/saalfeldlab/n5/issues/235"
           },
           {
+            "number": 236,
+            "repo": "saalfeldlab/n5",
+            "title": "Recommended way to encode spatial transforms for N5 data?",
+            "url": "https://github.com/saalfeldlab/n5/issues/236"
+          },
+          {
             "number": 17,
             "repo": "saalfeldlab/n5-aws-s3",
             "title": "Usage of N5Exception.N5IOException",
@@ -7830,8 +7834,8 @@
         ]
       },
       "reviewer_prs": 18,
-      "support_issues": 108,
-      "total": 140
+      "support_issues": 109,
+      "total": 141
     },
     {
       "component_count": 6,
@@ -8137,7 +8141,7 @@
       "dev_name": "Curtis Rueden",
       "dev_url": "https://imagej.net/people/ctrueden",
       "developer_features": 107,
-      "maintainer_releases": 178,
+      "maintainer_releases": 180,
       "popups": {
         "components": [
           {
@@ -10413,6 +10417,10 @@
             "url": "https://github.com/imagej/op-finder"
           },
           {
+            "ga": "net.imglib2:imglib2",
+            "url": "https://github.com/imglib/imglib2"
+          },
+          {
             "ga": "net.imglib2:imglib2-algorithm",
             "url": "https://github.com/imglib/imglib2-algorithm"
           },
@@ -10451,6 +10459,10 @@
           {
             "ga": "org.janelia:H5J_Loader_Plugin",
             "url": "https://github.com/fiji/H5J_Loader_Plugin"
+          },
+          {
+            "ga": "org.morphonets:SNT",
+            "url": "https://github.com/morphonets/SNT"
           },
           {
             "ga": "org.scijava:app-launcher",
@@ -20248,7 +20260,7 @@
       },
       "reviewer_prs": 79,
       "support_issues": 1459,
-      "total": 1939
+      "total": 1941
     },
     {
       "component_count": 1,
@@ -23229,7 +23241,7 @@
       "dev_name": "David Hoerl",
       "dev_url": "https://imagej.net/people/hoerldavid",
       "developer_features": 0,
-      "maintainer_releases": 1,
+      "maintainer_releases": 0,
       "popups": {
         "components": [
           {
@@ -23247,12 +23259,7 @@
         ],
         "debugger_bugs": [],
         "developer_features": [],
-        "maintainer_releases": [
-          {
-            "ga": "net.preibisch:multiview-reconstruction",
-            "url": "https://github.com/JaneliaSciComp/multiview-reconstruction"
-          }
-        ],
+        "maintainer_releases": [],
         "reviewer_prs": [
           {
             "number": 162,
@@ -24052,7 +24059,7 @@
       },
       "reviewer_prs": 6,
       "support_issues": 126,
-      "total": 133
+      "total": 132
     },
     {
       "component_count": 8,
@@ -24950,7 +24957,7 @@
       "dev_id": "kephale",
       "dev_name": "Kyle Harrington",
       "dev_url": "https://imagej.net/User:Kharrington",
-      "developer_features": 7,
+      "developer_features": 6,
       "maintainer_releases": 3,
       "popups": {
         "components": [
@@ -25002,12 +25009,6 @@
             "repo": "morphonets/SNT",
             "title": "Feature request: minimum width for Fills",
             "url": "https://github.com/morphonets/SNT/issues/196"
-          },
-          {
-            "number": 229,
-            "repo": "morphonets/SNT",
-            "title": "Update demo scripts to reflect newer additions to the API",
-            "url": "https://github.com/morphonets/SNT/issues/229"
           },
           {
             "number": 266,
@@ -25127,7 +25128,7 @@
       },
       "reviewer_prs": 2,
       "support_issues": 13,
-      "total": 25
+      "total": 24
     },
     {
       "component_count": 5,
@@ -26909,12 +26910,12 @@
     },
     {
       "component_count": 3,
-      "debugger_bugs": 2,
+      "debugger_bugs": 1,
       "dev_id": "tferr",
       "dev_name": "Tiago Ferreira",
       "dev_url": "https://imagej.net/people/tferr",
-      "developer_features": 7,
-      "maintainer_releases": 0,
+      "developer_features": 6,
+      "maintainer_releases": 1,
       "popups": {
         "components": [
           {
@@ -26936,12 +26937,6 @@
             "repo": "morphonets/SNT",
             "title": "Unable to use sciview",
             "url": "https://github.com/morphonets/SNT/issues/245"
-          },
-          {
-            "number": 353,
-            "repo": "morphonets/SNT",
-            "title": "NEW SNT v5.0.90 Split Tree at Active Node not working",
-            "url": "https://github.com/morphonets/SNT/issues/353"
           }
         ],
         "developer_features": [
@@ -26976,19 +26971,18 @@
             "url": "https://github.com/morphonets/SNT/issues/196"
           },
           {
-            "number": 229,
-            "repo": "morphonets/SNT",
-            "title": "Update demo scripts to reflect newer additions to the API",
-            "url": "https://github.com/morphonets/SNT/issues/229"
-          },
-          {
             "number": 266,
             "repo": "morphonets/SNT",
             "title": "Feature request:  Sholl: Extend \"skip somatic segments\" to multi-node soma paths?",
             "url": "https://github.com/morphonets/SNT/issues/266"
           }
         ],
-        "maintainer_releases": [],
+        "maintainer_releases": [
+          {
+            "ga": "org.morphonets:SNT",
+            "url": "https://github.com/morphonets/SNT"
+          }
+        ],
         "reviewer_prs": [],
         "support_issues": [
           {
@@ -27028,12 +27022,6 @@
             "url": "https://github.com/morphonets/SNT/issues/196"
           },
           {
-            "number": 229,
-            "repo": "morphonets/SNT",
-            "title": "Update demo scripts to reflect newer additions to the API",
-            "url": "https://github.com/morphonets/SNT/issues/229"
-          },
-          {
             "number": 245,
             "repo": "morphonets/SNT",
             "title": "Unable to use sciview",
@@ -27052,28 +27040,22 @@
             "url": "https://github.com/morphonets/SNT/issues/340"
           },
           {
-            "number": 341,
-            "repo": "morphonets/SNT",
-            "title": "Bvv click precision needs auditing",
-            "url": "https://github.com/morphonets/SNT/issues/341"
-          },
-          {
             "number": 346,
             "repo": "morphonets/SNT",
             "title": "DelineationsManager: Loading of large masks (labels image) could stall the EDT",
             "url": "https://github.com/morphonets/SNT/issues/346"
           },
           {
-            "number": 353,
+            "number": 355,
             "repo": "morphonets/SNT",
-            "title": "NEW SNT v5.0.90 Split Tree at Active Node not working",
-            "url": "https://github.com/morphonets/SNT/issues/353"
+            "title": "Known issues in v5.0.90",
+            "url": "https://github.com/morphonets/SNT/issues/355"
           }
         ]
       },
       "reviewer_prs": 0,
-      "support_issues": 13,
-      "total": 22
+      "support_issues": 11,
+      "total": 19
     },
     {
       "component_count": 18,
@@ -30899,7 +30881,7 @@
       "dev_name": "Tobias Pietzsch",
       "dev_url": "https://imagej.net/User:tpietzsch",
       "developer_features": 8,
-      "maintainer_releases": 13,
+      "maintainer_releases": 14,
       "popups": {
         "components": [
           {
@@ -31057,6 +31039,10 @@
         ],
         "maintainer_releases": [
           {
+            "ga": "net.imglib2:imglib2",
+            "url": "https://github.com/imglib/imglib2"
+          },
+          {
             "ga": "net.imglib2:imglib2-algorithm",
             "url": "https://github.com/imglib/imglib2-algorithm"
           },
@@ -31127,12 +31113,6 @@
             "repo": "imglib/imglib2",
             "title": "RealRandomAccessible: extend RandomAccessible",
             "url": "https://github.com/imglib/imglib2/pull/378"
-          },
-          {
-            "number": 388,
-            "repo": "imglib/imglib2",
-            "title": "feat: reshape transform and view",
-            "url": "https://github.com/imglib/imglib2/pull/388"
           },
           {
             "number": 83,
@@ -32362,7 +32342,7 @@
           }
         ]
       },
-      "reviewer_prs": 30,
+      "reviewer_prs": 29,
       "support_issues": 178,
       "total": 231
     }
