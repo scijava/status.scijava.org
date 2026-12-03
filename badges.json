@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T23:38:33Z",
+  "generated": "2026-12-03T04:46:30Z",
   "repos": {
     "JaneliaSciComp/BigStitcher": {
       "title": "build - passing",
@@ -614,7 +614,7 @@
       "workflow": "gradle.yml"
     },
     "ome/omero-model": {
-      "title": "Gradle - failing",
+      "title": "Gradle - passing",
       "workflow": "gradle.yml"
     },
     "ome/omero-renderer": {

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01 23:38 UTC",
+  "generated": "2026-12-03 04:46 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -3645,6 +3645,12 @@
             "url": "https://github.com/saalfeldlab/n5/pull/233"
           },
           {
+            "number": 237,
+            "repo": "saalfeldlab/n5",
+            "title": "fix: DatasetAccess.writeBlock for cropped block",
+            "url": "https://github.com/saalfeldlab/n5/pull/237"
+          },
+          {
             "number": 8,
             "repo": "saalfeldlab/n5-blosc",
             "title": "Unpin enforcer version",
@@ -5280,9 +5286,9 @@
           }
         ]
       },
-      "reviewer_prs": 39,
+      "reviewer_prs": 40,
       "support_issues": 256,
-      "total": 338
+      "total": 339
     },
     {
       "component_count": 1,
@@ -5543,16 +5549,22 @@
             "url": "https://github.com/scijava/scijava/pull/296"
           },
           {
-            "number": 299,
-            "repo": "scijava/scijava",
-            "title": "Migrate many classic Fiji plugins to SciJava Ops",
-            "url": "https://github.com/scijava/scijava/pull/299"
-          },
-          {
             "number": 300,
             "repo": "scijava/scijava",
             "title": "Add a listener for server startup/status",
             "url": "https://github.com/scijava/scijava/pull/300"
+          },
+          {
+            "number": 301,
+            "repo": "scijava/scijava",
+            "title": "Fix various bugs in scijava-ops-image",
+            "url": "https://github.com/scijava/scijava/pull/301"
+          },
+          {
+            "number": 302,
+            "repo": "scijava/scijava",
+            "title": "WIP: Fix NPEs from Jython server",
+            "url": "https://github.com/scijava/scijava/pull/302"
           }
         ],
         "support_issues": [
@@ -6926,9 +6938,9 @@
           }
         ]
       },
-      "reviewer_prs": 18,
+      "reviewer_prs": 19,
       "support_issues": 228,
-      "total": 264
+      "total": 265
     },
     {
       "component_count": 11,
@@ -7102,6 +7114,12 @@
             "repo": "saalfeldlab/n5",
             "title": "feat: add VlenUtf8BlockCodecInfo",
             "url": "https://github.com/saalfeldlab/n5/pull/233"
+          },
+          {
+            "number": 237,
+            "repo": "saalfeldlab/n5",
+            "title": "fix: DatasetAccess.writeBlock for cropped block",
+            "url": "https://github.com/saalfeldlab/n5/pull/237"
           },
           {
             "number": 14,
@@ -7833,9 +7851,9 @@
           }
         ]
       },
-      "reviewer_prs": 18,
+      "reviewer_prs": 19,
       "support_issues": 109,
-      "total": 141
+      "total": 142
     },
     {
       "component_count": 6,
@@ -8141,7 +8159,7 @@
       "dev_name": "Curtis Rueden",
       "dev_url": "https://imagej.net/people/ctrueden",
       "developer_features": 107,
-      "maintainer_releases": 180,
+      "maintainer_releases": 179,
       "popups": {
         "components": [
           {
@@ -10477,10 +10495,6 @@
             "url": "https://github.com/scijava/native-lib-loader"
           },
           {
-            "ga": "org.scijava:parsington",
-            "url": "https://github.com/scijava/parsington"
-          },
-          {
             "ga": "org.scijava:scijava-cache",
             "url": "https://github.com/scijava/scijava-cache"
           },
@@ -11291,16 +11305,22 @@
             "url": "https://github.com/scijava/scijava/pull/296"
           },
           {
-            "number": 299,
-            "repo": "scijava/scijava",
-            "title": "Migrate many classic Fiji plugins to SciJava Ops",
-            "url": "https://github.com/scijava/scijava/pull/299"
-          },
-          {
             "number": 300,
             "repo": "scijava/scijava",
             "title": "Add a listener for server startup/status",
             "url": "https://github.com/scijava/scijava/pull/300"
+          },
+          {
+            "number": 301,
+            "repo": "scijava/scijava",
+            "title": "Fix various bugs in scijava-ops-image",
+            "url": "https://github.com/scijava/scijava/pull/301"
+          },
+          {
+            "number": 302,
+            "repo": "scijava/scijava",
+            "title": "WIP: Fix NPEs from Jython server",
+            "url": "https://github.com/scijava/scijava/pull/302"
           },
           {
             "number": 91,
@@ -20258,7 +20278,7 @@
           }
         ]
       },
-      "reviewer_prs": 79,
+      "reviewer_prs": 80,
       "support_issues": 1459,
       "total": 1941
     },
@@ -20986,16 +21006,22 @@
             "url": "https://github.com/scijava/scijava/pull/296"
           },
           {
-            "number": 299,
-            "repo": "scijava/scijava",
-            "title": "Migrate many classic Fiji plugins to SciJava Ops",
-            "url": "https://github.com/scijava/scijava/pull/299"
-          },
-          {
             "number": 300,
             "repo": "scijava/scijava",
             "title": "Add a listener for server startup/status",
             "url": "https://github.com/scijava/scijava/pull/300"
+          },
+          {
+            "number": 301,
+            "repo": "scijava/scijava",
+            "title": "Fix various bugs in scijava-ops-image",
+            "url": "https://github.com/scijava/scijava/pull/301"
+          },
+          {
+            "number": 302,
+            "repo": "scijava/scijava",
+            "title": "WIP: Fix NPEs from Jython server",
+            "url": "https://github.com/scijava/scijava/pull/302"
           }
         ],
         "support_issues": [
@@ -21385,9 +21411,9 @@
           }
         ]
       },
-      "reviewer_prs": 5,
+      "reviewer_prs": 6,
       "support_issues": 64,
-      "total": 75
+      "total": 76
     },
     {
       "component_count": 2,
@@ -22051,16 +22077,22 @@
             "url": "https://github.com/scijava/scijava/pull/296"
           },
           {
-            "number": 299,
-            "repo": "scijava/scijava",
-            "title": "Migrate many classic Fiji plugins to SciJava Ops",
-            "url": "https://github.com/scijava/scijava/pull/299"
-          },
-          {
             "number": 300,
             "repo": "scijava/scijava",
             "title": "Add a listener for server startup/status",
             "url": "https://github.com/scijava/scijava/pull/300"
+          },
+          {
+            "number": 301,
+            "repo": "scijava/scijava",
+            "title": "Fix various bugs in scijava-ops-image",
+            "url": "https://github.com/scijava/scijava/pull/301"
+          },
+          {
+            "number": 302,
+            "repo": "scijava/scijava",
+            "title": "WIP: Fix NPEs from Jython server",
+            "url": "https://github.com/scijava/scijava/pull/302"
           }
         ],
         "support_issues": [
@@ -23230,9 +23262,9 @@
           }
         ]
       },
-      "reviewer_prs": 7,
+      "reviewer_prs": 8,
       "support_issues": 194,
-      "total": 206
+      "total": 207
     },
     {
       "component_count": 3,
@@ -27048,7 +27080,7 @@
           {
             "number": 355,
             "repo": "morphonets/SNT",
-            "title": "Known issues in v5.0.90",
+            "title": "SNT v5.1.0 release list",
             "url": "https://github.com/morphonets/SNT/issues/355"
           }
         ]
