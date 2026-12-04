@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03 04:46 UTC",
+  "generated": "2026-12-04 05:49 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -526,7 +526,7 @@
       "dev_name": "Stephan Preibisch",
       "dev_url": "https://imagej.net/User:StephanP",
       "developer_features": 9,
-      "maintainer_releases": 12,
+      "maintainer_releases": 13,
       "popups": {
         "components": [
           {
@@ -700,6 +700,10 @@
           {
             "ga": "net.imglib2:imglib2-roi",
             "url": "https://github.com/imglib/imglib2-roi"
+          },
+          {
+            "ga": "net.preibisch:multiview-reconstruction",
+            "url": "https://github.com/JaneliaSciComp/multiview-reconstruction"
           },
           {
             "ga": "sc.fiji:Descriptor_based_registration",
@@ -2687,7 +2691,7 @@
       },
       "reviewer_prs": 22,
       "support_issues": 305,
-      "total": 350
+      "total": 351
     },
     {
       "component_count": 8,
@@ -5559,12 +5563,6 @@
             "repo": "scijava/scijava",
             "title": "Fix various bugs in scijava-ops-image",
             "url": "https://github.com/scijava/scijava/pull/301"
-          },
-          {
-            "number": 302,
-            "repo": "scijava/scijava",
-            "title": "WIP: Fix NPEs from Jython server",
-            "url": "https://github.com/scijava/scijava/pull/302"
           }
         ],
         "support_issues": [
@@ -6938,9 +6936,9 @@
           }
         ]
       },
-      "reviewer_prs": 19,
+      "reviewer_prs": 18,
       "support_issues": 228,
-      "total": 265
+      "total": 264
     },
     {
       "component_count": 11,
@@ -8159,7 +8157,7 @@
       "dev_name": "Curtis Rueden",
       "dev_url": "https://imagej.net/people/ctrueden",
       "developer_features": 107,
-      "maintainer_releases": 179,
+      "maintainer_releases": 194,
       "popups": {
         "components": [
           {
@@ -10499,12 +10497,32 @@
             "url": "https://github.com/scijava/scijava-cache"
           },
           {
+            "ga": "org.scijava:scijava-collections",
+            "url": "https://github.com/scijava/scijava"
+          },
+          {
             "ga": "org.scijava:scijava-common",
             "url": "https://github.com/scijava/scijava-common"
           },
           {
+            "ga": "org.scijava:scijava-common3",
+            "url": "https://github.com/scijava/scijava"
+          },
+          {
+            "ga": "org.scijava:scijava-concurrent",
+            "url": "https://github.com/scijava/scijava"
+          },
+          {
             "ga": "org.scijava:scijava-config",
             "url": "https://github.com/scijava/scijava-config"
+          },
+          {
+            "ga": "org.scijava:scijava-discovery",
+            "url": "https://github.com/scijava/scijava"
+          },
+          {
+            "ga": "org.scijava:scijava-function",
+            "url": "https://github.com/scijava/scijava"
           },
           {
             "ga": "org.scijava:scijava-grab",
@@ -10519,8 +10537,24 @@
             "url": "https://github.com/scijava/scijava-java3d"
           },
           {
+            "ga": "org.scijava:scijava-legacy",
+            "url": "https://github.com/scijava/scijava"
+          },
+          {
             "ga": "org.scijava:scijava-log-slf4j",
             "url": "https://github.com/scijava/scijava-log-slf4j"
+          },
+          {
+            "ga": "org.scijava:scijava-meta",
+            "url": "https://github.com/scijava/scijava"
+          },
+          {
+            "ga": "org.scijava:scijava-ops-api",
+            "url": "https://github.com/scijava/scijava"
+          },
+          {
+            "ga": "org.scijava:scijava-ops-engine",
+            "url": "https://github.com/scijava/scijava"
           },
           {
             "ga": "org.scijava:scijava-ops-flim",
@@ -10536,6 +10570,10 @@
           },
           {
             "ga": "org.scijava:scijava-ops-opencv",
+            "url": "https://github.com/scijava/scijava"
+          },
+          {
+            "ga": "org.scijava:scijava-ops-spi",
             "url": "https://github.com/scijava/scijava"
           },
           {
@@ -10559,8 +10597,20 @@
             "url": "https://github.com/scijava/scijava-plugins-text-plain"
           },
           {
+            "ga": "org.scijava:scijava-priority",
+            "url": "https://github.com/scijava/scijava"
+          },
+          {
+            "ga": "org.scijava:scijava-progress",
+            "url": "https://github.com/scijava/scijava"
+          },
+          {
             "ga": "org.scijava:scijava-search",
             "url": "https://github.com/scijava/scijava-search"
+          },
+          {
+            "ga": "org.scijava:scijava-struct",
+            "url": "https://github.com/scijava/scijava"
           },
           {
             "ga": "org.scijava:scijava-table",
@@ -10568,6 +10618,14 @@
           },
           {
             "ga": "org.scijava:scijava-taglets",
+            "url": "https://github.com/scijava/scijava"
+          },
+          {
+            "ga": "org.scijava:scijava-testutil",
+            "url": "https://github.com/scijava/scijava"
+          },
+          {
+            "ga": "org.scijava:scijava-types",
             "url": "https://github.com/scijava/scijava"
           },
           {
@@ -11315,12 +11373,6 @@
             "repo": "scijava/scijava",
             "title": "Fix various bugs in scijava-ops-image",
             "url": "https://github.com/scijava/scijava/pull/301"
-          },
-          {
-            "number": 302,
-            "repo": "scijava/scijava",
-            "title": "WIP: Fix NPEs from Jython server",
-            "url": "https://github.com/scijava/scijava/pull/302"
           },
           {
             "number": 91,
@@ -20278,9 +20330,9 @@
           }
         ]
       },
-      "reviewer_prs": 80,
+      "reviewer_prs": 79,
       "support_issues": 1459,
-      "total": 1941
+      "total": 1955
     },
     {
       "component_count": 1,
@@ -21016,12 +21068,6 @@
             "repo": "scijava/scijava",
             "title": "Fix various bugs in scijava-ops-image",
             "url": "https://github.com/scijava/scijava/pull/301"
-          },
-          {
-            "number": 302,
-            "repo": "scijava/scijava",
-            "title": "WIP: Fix NPEs from Jython server",
-            "url": "https://github.com/scijava/scijava/pull/302"
           }
         ],
         "support_issues": [
@@ -21411,9 +21457,9 @@
           }
         ]
       },
-      "reviewer_prs": 6,
+      "reviewer_prs": 5,
       "support_issues": 64,
-      "total": 76
+      "total": 75
     },
     {
       "component_count": 2,
@@ -22087,12 +22133,6 @@
             "repo": "scijava/scijava",
             "title": "Fix various bugs in scijava-ops-image",
             "url": "https://github.com/scijava/scijava/pull/301"
-          },
-          {
-            "number": 302,
-            "repo": "scijava/scijava",
-            "title": "WIP: Fix NPEs from Jython server",
-            "url": "https://github.com/scijava/scijava/pull/302"
           }
         ],
         "support_issues": [
@@ -23262,9 +23302,9 @@
           }
         ]
       },
-      "reviewer_prs": 8,
+      "reviewer_prs": 7,
       "support_issues": 194,
-      "total": 207
+      "total": 206
     },
     {
       "component_count": 3,
@@ -23273,7 +23313,7 @@
       "dev_name": "David Hoerl",
       "dev_url": "https://imagej.net/people/hoerldavid",
       "developer_features": 0,
-      "maintainer_releases": 0,
+      "maintainer_releases": 1,
       "popups": {
         "components": [
           {
@@ -23291,7 +23331,12 @@
         ],
         "debugger_bugs": [],
         "developer_features": [],
-        "maintainer_releases": [],
+        "maintainer_releases": [
+          {
+            "ga": "net.preibisch:multiview-reconstruction",
+            "url": "https://github.com/JaneliaSciComp/multiview-reconstruction"
+          }
+        ],
         "reviewer_prs": [
           {
             "number": 162,
@@ -24091,7 +24136,7 @@
       },
       "reviewer_prs": 6,
       "support_issues": 126,
-      "total": 132
+      "total": 133
     },
     {
       "component_count": 8,

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T04:46:30Z",
+  "generated": "2026-12-04T05:49:52Z",
   "repos": {
     "JaneliaSciComp/BigStitcher": {
       "title": "build - passing",
@@ -734,7 +734,7 @@
       "workflow": "build.yml"
     },
     "scijava/scijava": {
-      "title": "build - failing",
+      "title": "build - passing",
       "workflow": "build.yml"
     },
     "scijava/scijava-cache": {
