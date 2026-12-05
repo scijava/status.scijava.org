@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04 05:49 UTC",
+  "generated": "2026-12-05 14:07 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -227,6 +227,18 @@
             "repo": "mobie/mobie-io",
             "title": "Fix CI: point tests at reachable test data",
             "url": "https://github.com/mobie/mobie-io/pull/189"
+          },
+          {
+            "number": 190,
+            "repo": "mobie/mobie-io",
+            "title": "Bump ome-zarr-fiji to 0.11.0 and use PyramidContents.omeroChannels()",
+            "url": "https://github.com/mobie/mobie-io/pull/190"
+          },
+          {
+            "number": 191,
+            "repo": "mobie/mobie-io",
+            "title": "Load Pyramidal image data through MoBIE's SharedQueue",
+            "url": "https://github.com/mobie/mobie-io/pull/191"
           }
         ],
         "support_issues": [
@@ -490,9 +502,9 @@
           }
         ]
       },
-      "reviewer_prs": 1,
+      "reviewer_prs": 3,
       "support_issues": 43,
-      "total": 57
+      "total": 59
     },
     {
       "component_count": 1,
@@ -28673,6 +28685,18 @@
             "url": "https://github.com/mobie/mobie-io/pull/189"
           },
           {
+            "number": 190,
+            "repo": "mobie/mobie-io",
+            "title": "Bump ome-zarr-fiji to 0.11.0 and use PyramidContents.omeroChannels()",
+            "url": "https://github.com/mobie/mobie-io/pull/190"
+          },
+          {
+            "number": 191,
+            "repo": "mobie/mobie-io",
+            "title": "Load Pyramidal image data through MoBIE's SharedQueue",
+            "url": "https://github.com/mobie/mobie-io/pull/191"
+          },
+          {
             "number": 416,
             "repo": "mobie/mobie-viewer-fiji",
             "title": "Dynamic gridView, sources and views description",
@@ -28685,10 +28709,10 @@
             "url": "https://github.com/mobie/mobie-viewer-fiji/pull/565"
           },
           {
-            "number": 1339,
+            "number": 1340,
             "repo": "mobie/mobie-viewer-fiji",
-            "title": "Refuse an unavailable OME-Zarr reader in the MoBIE settings",
-            "url": "https://github.com/mobie/mobie-viewer-fiji/pull/1339"
+            "title": "Add menu command opening the 2021 PlatyBrowser project",
+            "url": "https://github.com/mobie/mobie-viewer-fiji/pull/1340"
           }
         ],
         "support_issues": [
@@ -30860,9 +30884,9 @@
           }
         ]
       },
-      "reviewer_prs": 4,
+      "reviewer_prs": 6,
       "support_issues": 361,
-      "total": 534
+      "total": 536
     },
     {
       "component_count": 1,

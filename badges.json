@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T05:49:52Z",
+  "generated": "2026-12-05T14:07:38Z",
   "repos": {
     "JaneliaSciComp/BigStitcher": {
       "title": "build - passing",
@@ -570,7 +570,7 @@
       "workflow": "build.yml"
     },
     "mobie/mobie-viewer-fiji": {
-      "title": "build - failing",
+      "title": "build - passing",
       "workflow": "build.yml"
     },
     "morphonets/SNT": {
