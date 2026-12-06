@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05 14:07 UTC",
+  "generated": "2026-12-06 14:17 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -31348,6 +31348,12 @@
             "url": "https://github.com/bigdataviewer/bigdataviewer-core/pull/222"
           },
           {
+            "number": 231,
+            "repo": "bigdataviewer/bigdataviewer-core",
+            "title": "Point users to the scrollable source cards in Help",
+            "url": "https://github.com/bigdataviewer/bigdataviewer-core/pull/231"
+          },
+          {
             "number": 4,
             "repo": "bigdataviewer/bigdataviewer_fiji",
             "title": "Drag/drop BigDataViewer .xml support",
@@ -32443,9 +32449,9 @@
           }
         ]
       },
-      "reviewer_prs": 29,
+      "reviewer_prs": 30,
       "support_issues": 178,
-      "total": 231
+      "total": 232
     }
   ]
 }
