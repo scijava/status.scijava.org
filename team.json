@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06 14:17 UTC",
+  "generated": "2026-12-07 16:47 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -465,18 +465,6 @@
             "url": "https://github.com/mobie/mobie-io/issues/171"
           },
           {
-            "number": 172,
-            "repo": "mobie/mobie-io",
-            "title": "Documentation request: basic api usage (for opening OME-Zarr as ImagePlus)",
-            "url": "https://github.com/mobie/mobie-io/issues/172"
-          },
-          {
-            "number": 173,
-            "repo": "mobie/mobie-io",
-            "title": "Supporting OME-Zarr 0.5 via N5",
-            "url": "https://github.com/mobie/mobie-io/issues/173"
-          },
-          {
             "number": 174,
             "repo": "mobie/mobie-io",
             "title": "Blosc suppport",
@@ -503,8 +491,8 @@
         ]
       },
       "reviewer_prs": 3,
-      "support_issues": 43,
-      "total": 59
+      "support_issues": 41,
+      "total": 57
     },
     {
       "component_count": 1,
@@ -752,6 +740,18 @@
             "repo": "imglib/imglib2",
             "title": "RealRandomAccessible: extend RandomAccessible",
             "url": "https://github.com/imglib/imglib2/pull/378"
+          },
+          {
+            "number": 390,
+            "repo": "imglib/imglib2",
+            "title": "Format Localizable coordinates as exact integers",
+            "url": "https://github.com/imglib/imglib2/pull/390"
+          },
+          {
+            "number": 391,
+            "repo": "imglib/imglib2",
+            "title": "Add an overridable interval emptiness check",
+            "url": "https://github.com/imglib/imglib2/pull/391"
           },
           {
             "number": 83,
@@ -2701,9 +2701,9 @@
           }
         ]
       },
-      "reviewer_prs": 22,
+      "reviewer_prs": 24,
       "support_issues": 305,
-      "total": 351
+      "total": 353
     },
     {
       "component_count": 8,
@@ -3569,6 +3569,18 @@
             "repo": "imglib/imglib2",
             "title": "RealRandomAccessible: extend RandomAccessible",
             "url": "https://github.com/imglib/imglib2/pull/378"
+          },
+          {
+            "number": 390,
+            "repo": "imglib/imglib2",
+            "title": "Format Localizable coordinates as exact integers",
+            "url": "https://github.com/imglib/imglib2/pull/390"
+          },
+          {
+            "number": 391,
+            "repo": "imglib/imglib2",
+            "title": "Add an overridable interval emptiness check",
+            "url": "https://github.com/imglib/imglib2/pull/391"
           },
           {
             "number": 83,
@@ -5302,9 +5314,9 @@
           }
         ]
       },
-      "reviewer_prs": 40,
+      "reviewer_prs": 42,
       "support_issues": 256,
-      "total": 339
+      "total": 341
     },
     {
       "component_count": 1,
@@ -28939,18 +28951,6 @@
             "url": "https://github.com/mobie/mobie-io/issues/171"
           },
           {
-            "number": 172,
-            "repo": "mobie/mobie-io",
-            "title": "Documentation request: basic api usage (for opening OME-Zarr as ImagePlus)",
-            "url": "https://github.com/mobie/mobie-io/issues/172"
-          },
-          {
-            "number": 173,
-            "repo": "mobie/mobie-io",
-            "title": "Supporting OME-Zarr 0.5 via N5",
-            "url": "https://github.com/mobie/mobie-io/issues/173"
-          },
-          {
             "number": 174,
             "repo": "mobie/mobie-io",
             "title": "Blosc suppport",
@@ -30751,12 +30751,6 @@
             "url": "https://github.com/mobie/mobie-viewer-fiji/issues/1304"
           },
           {
-            "number": 1305,
-            "repo": "mobie/mobie-viewer-fiji",
-            "title": "add option to \"invert\" to elastix_spline_uri",
-            "url": "https://github.com/mobie/mobie-viewer-fiji/issues/1305"
-          },
-          {
             "number": 1306,
             "repo": "mobie/mobie-viewer-fiji",
             "title": "isRelativePath is confusing",
@@ -30885,8 +30879,8 @@
         ]
       },
       "reviewer_prs": 6,
-      "support_issues": 361,
-      "total": 536
+      "support_issues": 358,
+      "total": 533
     },
     {
       "component_count": 1,
@@ -31216,6 +31210,18 @@
             "url": "https://github.com/imglib/imglib2/pull/378"
           },
           {
+            "number": 390,
+            "repo": "imglib/imglib2",
+            "title": "Format Localizable coordinates as exact integers",
+            "url": "https://github.com/imglib/imglib2/pull/390"
+          },
+          {
+            "number": 391,
+            "repo": "imglib/imglib2",
+            "title": "Add an overridable interval emptiness check",
+            "url": "https://github.com/imglib/imglib2/pull/391"
+          },
+          {
             "number": 83,
             "repo": "imglib/imglib2-algorithm",
             "title": "Use new imglib2 parallelization approach",
@@ -31352,6 +31358,12 @@
             "repo": "bigdataviewer/bigdataviewer-core",
             "title": "Point users to the scrollable source cards in Help",
             "url": "https://github.com/bigdataviewer/bigdataviewer-core/pull/231"
+          },
+          {
+            "number": 232,
+            "repo": "bigdataviewer/bigdataviewer-core",
+            "title": "Allow positioning a BigDataViewer window before display",
+            "url": "https://github.com/bigdataviewer/bigdataviewer-core/pull/232"
           },
           {
             "number": 4,
@@ -32449,9 +32461,9 @@
           }
         ]
       },
-      "reviewer_prs": 30,
+      "reviewer_prs": 33,
       "support_issues": 178,
-      "total": 232
+      "total": 235
     }
   ]
 }
