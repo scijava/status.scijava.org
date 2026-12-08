@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07 16:47 UTC",
+  "generated": "2026-12-08 16:27 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -752,6 +752,12 @@
             "repo": "imglib/imglib2",
             "title": "Add an overridable interval emptiness check",
             "url": "https://github.com/imglib/imglib2/pull/391"
+          },
+          {
+            "number": 392,
+            "repo": "imglib/imglib2",
+            "title": "Use bulk localization to copy matching Point positions",
+            "url": "https://github.com/imglib/imglib2/pull/392"
           },
           {
             "number": 83,
@@ -2701,9 +2707,9 @@
           }
         ]
       },
-      "reviewer_prs": 24,
+      "reviewer_prs": 25,
       "support_issues": 305,
-      "total": 353
+      "total": 354
     },
     {
       "component_count": 8,
@@ -3581,6 +3587,12 @@
             "repo": "imglib/imglib2",
             "title": "Add an overridable interval emptiness check",
             "url": "https://github.com/imglib/imglib2/pull/391"
+          },
+          {
+            "number": 392,
+            "repo": "imglib/imglib2",
+            "title": "Use bulk localization to copy matching Point positions",
+            "url": "https://github.com/imglib/imglib2/pull/392"
           },
           {
             "number": 83,
@@ -5314,9 +5326,9 @@
           }
         ]
       },
-      "reviewer_prs": 42,
+      "reviewer_prs": 43,
       "support_issues": 256,
-      "total": 341
+      "total": 342
     },
     {
       "component_count": 1,
@@ -8181,7 +8193,7 @@
       "dev_name": "Curtis Rueden",
       "dev_url": "https://imagej.net/people/ctrueden",
       "developer_features": 107,
-      "maintainer_releases": 194,
+      "maintainer_releases": 193,
       "popups": {
         "components": [
           {
@@ -10443,10 +10455,6 @@
           {
             "ga": "net.imagej:imagej-ui-awt",
             "url": "https://github.com/imagej/imagej-ui-awt"
-          },
-          {
-            "ga": "net.imagej:imagej-ui-swing",
-            "url": "https://github.com/imagej/imagej-ui-swing"
           },
           {
             "ga": "net.imagej:imagej-updater",
@@ -20356,7 +20364,7 @@
       },
       "reviewer_prs": 79,
       "support_issues": 1459,
-      "total": 1955
+      "total": 1954
     },
     {
       "component_count": 1,
@@ -31222,6 +31230,12 @@
             "url": "https://github.com/imglib/imglib2/pull/391"
           },
           {
+            "number": 392,
+            "repo": "imglib/imglib2",
+            "title": "Use bulk localization to copy matching Point positions",
+            "url": "https://github.com/imglib/imglib2/pull/392"
+          },
+          {
             "number": 83,
             "repo": "imglib/imglib2-algorithm",
             "title": "Use new imglib2 parallelization approach",
@@ -31364,6 +31378,12 @@
             "repo": "bigdataviewer/bigdataviewer-core",
             "title": "Allow positioning a BigDataViewer window before display",
             "url": "https://github.com/bigdataviewer/bigdataviewer-core/pull/232"
+          },
+          {
+            "number": 233,
+            "repo": "bigdataviewer/bigdataviewer-core",
+            "title": "Allow configuring the viewer canvas background color",
+            "url": "https://github.com/bigdataviewer/bigdataviewer-core/pull/233"
           },
           {
             "number": 4,
@@ -32461,9 +32481,9 @@
           }
         ]
       },
-      "reviewer_prs": 33,
+      "reviewer_prs": 35,
       "support_issues": 178,
-      "total": 235
+      "total": 237
     }
   ]
 }
