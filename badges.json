@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T16:27:13Z",
+  "generated": "2026-12-09T18:46:13Z",
   "repos": {
     "JaneliaSciComp/BigStitcher": {
       "title": "build - passing",
@@ -570,7 +570,7 @@
       "workflow": "build.yml"
     },
     "mobie/mobie-viewer-fiji": {
-      "title": "build - passing",
+      "title": "build - failing",
       "workflow": "build.yml"
     },
     "morphonets/SNT": {
@@ -614,7 +614,7 @@
       "workflow": "gradle.yml"
     },
     "ome/omero-model": {
-      "title": "Gradle - passing",
+      "title": "Gradle - failing",
       "workflow": "gradle.yml"
     },
     "ome/omero-renderer": {

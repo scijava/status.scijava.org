@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08 16:27 UTC",
+  "generated": "2026-12-09 18:46 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -131,7 +131,7 @@
       "dev_name": "Ekaterina Moreva",
       "dev_url": "https://github.com/KateMoreva",
       "developer_features": 8,
-      "maintainer_releases": 1,
+      "maintainer_releases": 0,
       "popups": {
         "components": [
           {
@@ -215,30 +215,13 @@
             "url": "https://github.com/mobie/mobie-io/issues/154"
           }
         ],
-        "maintainer_releases": [
-          {
-            "ga": "org.embl.mobie:mobie-io",
-            "url": "https://github.com/mobie/mobie-io"
-          }
-        ],
+        "maintainer_releases": [],
         "reviewer_prs": [
           {
             "number": 189,
             "repo": "mobie/mobie-io",
             "title": "Fix CI: point tests at reachable test data",
             "url": "https://github.com/mobie/mobie-io/pull/189"
-          },
-          {
-            "number": 190,
-            "repo": "mobie/mobie-io",
-            "title": "Bump ome-zarr-fiji to 0.11.0 and use PyramidContents.omeroChannels()",
-            "url": "https://github.com/mobie/mobie-io/pull/190"
-          },
-          {
-            "number": 191,
-            "repo": "mobie/mobie-io",
-            "title": "Load Pyramidal image data through MoBIE's SharedQueue",
-            "url": "https://github.com/mobie/mobie-io/pull/191"
           }
         ],
         "support_issues": [
@@ -490,9 +473,9 @@
           }
         ]
       },
-      "reviewer_prs": 3,
+      "reviewer_prs": 1,
       "support_issues": 41,
-      "total": 57
+      "total": 54
     },
     {
       "component_count": 1,
@@ -842,6 +825,12 @@
             "repo": "JaneliaSciComp/multiview-reconstruction",
             "title": "Fusion efficiency",
             "url": "https://github.com/JaneliaSciComp/multiview-reconstruction/pull/113"
+          },
+          {
+            "number": 115,
+            "repo": "JaneliaSciComp/multiview-reconstruction",
+            "title": "Solver efficiency: compress matches",
+            "url": "https://github.com/JaneliaSciComp/multiview-reconstruction/pull/115"
           },
           {
             "number": 46,
@@ -2707,9 +2696,9 @@
           }
         ]
       },
-      "reviewer_prs": 25,
+      "reviewer_prs": 26,
       "support_issues": 305,
-      "total": 354
+      "total": 355
     },
     {
       "component_count": 8,
@@ -3173,7 +3162,7 @@
       "dev_name": "Stephan Saalfeld",
       "dev_url": "https://imagej.net/User:Saalfeld",
       "developer_features": 18,
-      "maintainer_releases": 21,
+      "maintainer_releases": 22,
       "popups": {
         "components": [
           {
@@ -3483,6 +3472,10 @@
             "url": "https://github.com/imglib/imglib2-roi"
           },
           {
+            "ga": "org.janelia.saalfeldlab:n5",
+            "url": "https://github.com/saalfeldlab/n5"
+          },
+          {
             "ga": "org.janelia.saalfeldlab:n5-hdf5",
             "url": "https://github.com/saalfeldlab/n5-hdf5"
           },
@@ -3683,12 +3676,6 @@
             "repo": "saalfeldlab/n5",
             "title": "feat: add VlenUtf8BlockCodecInfo",
             "url": "https://github.com/saalfeldlab/n5/pull/233"
-          },
-          {
-            "number": 237,
-            "repo": "saalfeldlab/n5",
-            "title": "fix: DatasetAccess.writeBlock for cropped block",
-            "url": "https://github.com/saalfeldlab/n5/pull/237"
           },
           {
             "number": 8,
@@ -5326,7 +5313,7 @@
           }
         ]
       },
-      "reviewer_prs": 43,
+      "reviewer_prs": 42,
       "support_issues": 256,
       "total": 342
     },
@@ -6983,7 +6970,7 @@
       "dev_name": "John Bogovic",
       "dev_url": "https://imagej.net/User:Bogovic",
       "developer_features": 10,
-      "maintainer_releases": 4,
+      "maintainer_releases": 5,
       "popups": {
         "components": [
           {
@@ -7100,6 +7087,10 @@
             "url": "https://github.com/saalfeldlab/jitk-tps"
           },
           {
+            "ga": "org.janelia.saalfeldlab:n5",
+            "url": "https://github.com/saalfeldlab/n5"
+          },
+          {
             "ga": "org.janelia.saalfeldlab:n5-hdf5",
             "url": "https://github.com/saalfeldlab/n5-hdf5"
           },
@@ -7148,12 +7139,6 @@
             "repo": "saalfeldlab/n5",
             "title": "feat: add VlenUtf8BlockCodecInfo",
             "url": "https://github.com/saalfeldlab/n5/pull/233"
-          },
-          {
-            "number": 237,
-            "repo": "saalfeldlab/n5",
-            "title": "fix: DatasetAccess.writeBlock for cropped block",
-            "url": "https://github.com/saalfeldlab/n5/pull/237"
           },
           {
             "number": 14,
@@ -7885,7 +7870,7 @@
           }
         ]
       },
-      "reviewer_prs": 19,
+      "reviewer_prs": 18,
       "support_issues": 109,
       "total": 142
     },
@@ -23405,6 +23390,12 @@
             "repo": "JaneliaSciComp/multiview-reconstruction",
             "title": "Fusion efficiency",
             "url": "https://github.com/JaneliaSciComp/multiview-reconstruction/pull/113"
+          },
+          {
+            "number": 115,
+            "repo": "JaneliaSciComp/multiview-reconstruction",
+            "title": "Solver efficiency: compress matches",
+            "url": "https://github.com/JaneliaSciComp/multiview-reconstruction/pull/115"
           }
         ],
         "support_issues": [
@@ -24166,9 +24157,9 @@
           }
         ]
       },
-      "reviewer_prs": 6,
+      "reviewer_prs": 7,
       "support_issues": 126,
-      "total": 133
+      "total": 134
     },
     {
       "component_count": 8,
@@ -27665,7 +27656,7 @@
       "dev_name": "Christian Tischer",
       "dev_url": "https://github.com/tischi",
       "developer_features": 112,
-      "maintainer_releases": 4,
+      "maintainer_releases": 3,
       "popups": {
         "components": [
           {
@@ -28681,10 +28672,6 @@
         ],
         "maintainer_releases": [
           {
-            "ga": "org.embl.mobie:mobie-io",
-            "url": "https://github.com/mobie/mobie-io"
-          },
-          {
             "ga": "org.embl.mobie:mobie-viewer-fiji",
             "url": "https://github.com/mobie/mobie-viewer-fiji"
           },
@@ -28703,18 +28690,6 @@
             "repo": "mobie/mobie-io",
             "title": "Fix CI: point tests at reachable test data",
             "url": "https://github.com/mobie/mobie-io/pull/189"
-          },
-          {
-            "number": 190,
-            "repo": "mobie/mobie-io",
-            "title": "Bump ome-zarr-fiji to 0.11.0 and use PyramidContents.omeroChannels()",
-            "url": "https://github.com/mobie/mobie-io/pull/190"
-          },
-          {
-            "number": 191,
-            "repo": "mobie/mobie-io",
-            "title": "Load Pyramidal image data through MoBIE's SharedQueue",
-            "url": "https://github.com/mobie/mobie-io/pull/191"
           },
           {
             "number": 416,
@@ -30886,9 +30861,9 @@
           }
         ]
       },
-      "reviewer_prs": 6,
+      "reviewer_prs": 4,
       "support_issues": 358,
-      "total": 533
+      "total": 530
     },
     {
       "component_count": 1,
