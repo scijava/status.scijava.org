@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T18:46:13Z",
+  "generated": "2026-12-10T20:42:54Z",
   "repos": {
     "JaneliaSciComp/BigStitcher": {
       "title": "build - passing",
@@ -10,7 +10,7 @@
       "workflow": "build.yml"
     },
     "JaneliaSciComp/n5-zstandard": {
-      "title": "build - passing",
+      "title": "build - failing",
       "workflow": "build.yml"
     },
     "PreibischLab/multiview-simulation": {
@@ -514,7 +514,7 @@
       "workflow": "build.yml"
     },
     "imglib/imglib2": {
-      "title": "build - passing",
+      "title": "build - failing",
       "workflow": "build.yml"
     },
     "imglib/imglib2-algorithm": {
@@ -614,7 +614,7 @@
       "workflow": "gradle.yml"
     },
     "ome/omero-model": {
-      "title": "Gradle - failing",
+      "title": "Gradle - passing",
       "workflow": "gradle.yml"
     },
     "ome/omero-renderer": {
@@ -650,7 +650,7 @@
       "workflow": "build-main.yml"
     },
     "saalfeldlab/n5-blosc": {
-      "title": "build - passing",
+      "title": "build - failing",
       "workflow": "build.yml"
     },
     "saalfeldlab/n5-google-cloud": {
@@ -754,6 +754,10 @@
       "workflow": "build.yml"
     },
     "scijava/scijava-grab": {
+      "title": "build - passing",
+      "workflow": "build.yml"
+    },
+    "scijava/scijava-io-http": {
       "title": "build - passing",
       "workflow": "build.yml"
     },
