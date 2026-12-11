@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10 20:42 UTC",
+  "generated": "2026-12-11 21:50 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -2760,12 +2760,6 @@
         "reviewer_prs": [],
         "support_issues": [
           {
-            "number": 11,
-            "repo": "scijava/script-editor-jython",
-            "title": "NullPointerException parsing Jython scripts with hanging brackets",
-            "url": "https://github.com/scijava/script-editor-jython/issues/11"
-          },
-          {
             "number": 14,
             "repo": "scijava/script-editor-jython",
             "title": "Enable Goto Type",
@@ -2804,8 +2798,8 @@
         ]
       },
       "reviewer_prs": 0,
-      "support_issues": 7,
-      "total": 8
+      "support_issues": 6,
+      "total": 7
     },
     {
       "component_count": 3,
@@ -3168,7 +3162,7 @@
       "dev_name": "Stephan Saalfeld",
       "dev_url": "https://imagej.net/User:Saalfeld",
       "developer_features": 18,
-      "maintainer_releases": 20,
+      "maintainer_releases": 19,
       "popups": {
         "components": [
           {
@@ -3476,10 +3470,6 @@
           {
             "ga": "net.imglib2:imglib2-roi",
             "url": "https://github.com/imglib/imglib2-roi"
-          },
-          {
-            "ga": "org.janelia.saalfeldlab:n5-hdf5",
-            "url": "https://github.com/saalfeldlab/n5-hdf5"
           },
           {
             "ga": "sc.fiji:T2-NIT",
@@ -5325,7 +5315,7 @@
       },
       "reviewer_prs": 44,
       "support_issues": 256,
-      "total": 342
+      "total": 341
     },
     {
       "component_count": 1,
@@ -6974,7 +6964,7 @@
       "dev_name": "John Bogovic",
       "dev_url": "https://imagej.net/User:Bogovic",
       "developer_features": 10,
-      "maintainer_releases": 3,
+      "maintainer_releases": 2,
       "popups": {
         "components": [
           {
@@ -7089,10 +7079,6 @@
           {
             "ga": "jitk:jitk-tps",
             "url": "https://github.com/saalfeldlab/jitk-tps"
-          },
-          {
-            "ga": "org.janelia.saalfeldlab:n5-hdf5",
-            "url": "https://github.com/saalfeldlab/n5-hdf5"
           },
           {
             "ga": "sc.fiji:bigwarp_fiji",
@@ -7868,7 +7854,7 @@
       },
       "reviewer_prs": 18,
       "support_issues": 109,
-      "total": 140
+      "total": 139
     },
     {
       "component_count": 6,
@@ -11514,48 +11500,6 @@
             "repo": "scijava/scijava-ui-swing",
             "title": "SwingObjectWidget: set values by string comparison",
             "url": "https://github.com/scijava/scijava-ui-swing/pull/87"
-          },
-          {
-            "number": 41,
-            "repo": "scijava/script-editor",
-            "title": "Add language support plugin for Groovy.",
-            "url": "https://github.com/scijava/script-editor/pull/41"
-          },
-          {
-            "number": 70,
-            "repo": "scijava/script-editor",
-            "title": "AI assisted Script Editiing: removed dependencies, refactored OpenAI code, added anthropic Claude",
-            "url": "https://github.com/scijava/script-editor/pull/70"
-          },
-          {
-            "number": 83,
-            "repo": "scijava/script-editor",
-            "title": "Open the first tab in the text editor only once",
-            "url": "https://github.com/scijava/script-editor/pull/83"
-          },
-          {
-            "number": 84,
-            "repo": "scijava/script-editor",
-            "title": "avoid display of erroneous error message when running ijm's",
-            "url": "https://github.com/scijava/script-editor/pull/84"
-          },
-          {
-            "number": 8,
-            "repo": "scijava/scripting-groovy",
-            "title": "Add a scijava-code-lsp ScriptDialect",
-            "url": "https://github.com/scijava/scripting-groovy/pull/8"
-          },
-          {
-            "number": 14,
-            "repo": "scijava/scripting-jython",
-            "title": "Add a scijava-code-lsp ScriptDialect",
-            "url": "https://github.com/scijava/scripting-jython/pull/14"
-          },
-          {
-            "number": 8,
-            "repo": "scijava/scripting-kotlin",
-            "title": "Fix circular dependencies",
-            "url": "https://github.com/scijava/scripting-kotlin/pull/8"
           },
           {
             "number": 22,
@@ -18880,120 +18824,6 @@
             "url": "https://github.com/scijava/scijava-ui-swing/issues/91"
           },
           {
-            "number": 62,
-            "repo": "scijava/script-editor",
-            "title": "Add dependencies automatically",
-            "url": "https://github.com/scijava/script-editor/issues/62"
-          },
-          {
-            "number": 61,
-            "repo": "scijava/script-editor",
-            "title": "Add support for single-step debugging",
-            "url": "https://github.com/scijava/script-editor/issues/61"
-          },
-          {
-            "number": 60,
-            "repo": "scijava/script-editor",
-            "title": "Add Font selection to script editor",
-            "url": "https://github.com/scijava/script-editor/issues/60"
-          },
-          {
-            "number": 59,
-            "repo": "scijava/script-editor",
-            "title": "Give the Script Editor an Install command",
-            "url": "https://github.com/scijava/script-editor/issues/59"
-          },
-          {
-            "number": 5,
-            "repo": "scijava/script-editor",
-            "title": "Implement the Debug menu from ImageJ 1.x",
-            "url": "https://github.com/scijava/script-editor/issues/5"
-          },
-          {
-            "number": 6,
-            "repo": "scijava/script-editor",
-            "title": "Provide functionality to find and locate template scripts",
-            "url": "https://github.com/scijava/script-editor/issues/6"
-          },
-          {
-            "number": 11,
-            "repo": "scijava/script-editor",
-            "title": "Warn if a script contains curly quotes",
-            "url": "https://github.com/scijava/script-editor/issues/11"
-          },
-          {
-            "number": 12,
-            "repo": "scijava/script-editor",
-            "title": "Implement an extensible way to add buttons to the script editor",
-            "url": "https://github.com/scijava/script-editor/issues/12"
-          },
-          {
-            "number": 16,
-            "repo": "scijava/script-editor",
-            "title": "Use shortcut that also works on non-US keyboard layout",
-            "url": "https://github.com/scijava/script-editor/issues/16"
-          },
-          {
-            "number": 20,
-            "repo": "scijava/script-editor",
-            "title": "Script editor keyboard shortcuts not working on Mac (increase/decrease font size, block comment)",
-            "url": "https://github.com/scijava/script-editor/issues/20"
-          },
-          {
-            "number": 23,
-            "repo": "scijava/script-editor",
-            "title": "Unify ImageJMacroTokenMaker with the new code completion functionality",
-            "url": "https://github.com/scijava/script-editor/issues/23"
-          },
-          {
-            "number": 24,
-            "repo": "scijava/script-editor",
-            "title": "Implement Install Macros functionality",
-            "url": "https://github.com/scijava/script-editor/issues/24"
-          },
-          {
-            "number": 39,
-            "repo": "scijava/script-editor",
-            "title": "Confusing semantics for variable names in default bindings of interpreter",
-            "url": "https://github.com/scijava/script-editor/issues/39"
-          },
-          {
-            "number": 54,
-            "repo": "scijava/script-editor",
-            "title": "JythonAutoCompletions fail to load in Fiji",
-            "url": "https://github.com/scijava/script-editor/issues/54"
-          },
-          {
-            "number": 73,
-            "repo": "scijava/script-editor",
-            "title": "Add TextEditor API reporting number of tabs open",
-            "url": "https://github.com/scijava/script-editor/issues/73"
-          },
-          {
-            "number": 75,
-            "repo": "scijava/script-editor",
-            "title": "EditorPane.getFileName should be public",
-            "url": "https://github.com/scijava/script-editor/issues/75"
-          },
-          {
-            "number": 76,
-            "repo": "scijava/script-editor",
-            "title": "TextEditorTab.editorPane should return an EditorPane",
-            "url": "https://github.com/scijava/script-editor/issues/76"
-          },
-          {
-            "number": 77,
-            "repo": "scijava/script-editor",
-            "title": "Script Editor cancel/interrupt does not reliably stop a running script",
-            "url": "https://github.com/scijava/script-editor/issues/77"
-          },
-          {
-            "number": 79,
-            "repo": "scijava/script-editor",
-            "title": "Script language environments should be released",
-            "url": "https://github.com/scijava/script-editor/issues/79"
-          },
-          {
             "number": 5,
             "repo": "scijava/scripting-clojure",
             "title": "Script parameters lead to unbound system variables in Clojure",
@@ -20345,9 +20175,9 @@
           }
         ]
       },
-      "reviewer_prs": 80,
-      "support_issues": 1459,
-      "total": 1954
+      "reviewer_prs": 73,
+      "support_issues": 1440,
+      "total": 1928
     },
     {
       "component_count": 1,
@@ -25363,7 +25193,7 @@
           {
             "number": 128,
             "repo": "juglab/labkit-ui",
-            "title": "Update to pom-scijava 44",
+            "title": "Update to pom-scijava 45.1.0",
             "url": "https://github.com/juglab/labkit-ui/pull/128"
           }
         ],

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T20:42:54Z",
+  "generated": "2026-12-11T21:50:41Z",
   "repos": {
     "JaneliaSciComp/BigStitcher": {
       "title": "build - passing",
@@ -742,7 +742,7 @@
       "workflow": "build.yml"
     },
     "scijava/scijava-common": {
-      "title": "build - failing",
+      "title": "build - passing",
       "workflow": "build.yml"
     },
     "scijava/scijava-config": {
@@ -810,63 +810,7 @@
       "workflow": "build.yml"
     },
     "scijava/script-editor": {
-      "title": "build - passing",
-      "workflow": "build.yml"
-    },
-    "scijava/script-editor-jython": {
-      "title": "build - passing",
-      "workflow": "build.yml"
-    },
-    "scijava/script-editor-scala": {
-      "title": "build - passing",
-      "workflow": "build.yml"
-    },
-    "scijava/scripting-beanshell": {
-      "title": "build - passing",
-      "workflow": "build.yml"
-    },
-    "scijava/scripting-clojure": {
-      "title": "build - passing",
-      "workflow": "build.yml"
-    },
-    "scijava/scripting-groovy": {
-      "title": "build - passing",
-      "workflow": "build.yml"
-    },
-    "scijava/scripting-java": {
-      "title": "build - passing",
-      "workflow": "build.yml"
-    },
-    "scijava/scripting-javascript": {
-      "title": "build - passing",
-      "workflow": "build.yml"
-    },
-    "scijava/scripting-jruby": {
-      "title": "build - passing",
-      "workflow": "build.yml"
-    },
-    "scijava/scripting-jython": {
-      "title": "build - passing",
-      "workflow": "build.yml"
-    },
-    "scijava/scripting-kotlin": {
-      "title": "build - passing",
-      "workflow": "build.yml"
-    },
-    "scijava/scripting-matlab": {
-      "title": "build - passing",
-      "workflow": "build.yml"
-    },
-    "scijava/scripting-python": {
-      "title": "build - passing",
-      "workflow": "build.yml"
-    },
-    "scijava/scripting-renjin": {
-      "title": "build - passing",
-      "workflow": "build.yml"
-    },
-    "scijava/scripting-scala": {
-      "title": "build - passing",
+      "title": "build - failing",
       "workflow": "build.yml"
     },
     "scijava/swing-checkbox-tree": {
