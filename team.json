@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11 21:50 UTC",
+  "generated": "2026-12-12 20:32 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -837,6 +837,12 @@
             "repo": "JaneliaSciComp/multiview-reconstruction",
             "title": "Solver efficiency: compress matches",
             "url": "https://github.com/JaneliaSciComp/multiview-reconstruction/pull/115"
+          },
+          {
+            "number": 116,
+            "repo": "JaneliaSciComp/multiview-reconstruction",
+            "title": "TPS Fusion Binning",
+            "url": "https://github.com/JaneliaSciComp/multiview-reconstruction/pull/116"
           },
           {
             "number": 46,
@@ -2702,9 +2708,9 @@
           }
         ]
       },
-      "reviewer_prs": 27,
+      "reviewer_prs": 28,
       "support_issues": 305,
-      "total": 356
+      "total": 357
     },
     {
       "component_count": 8,
@@ -23202,6 +23208,12 @@
             "repo": "JaneliaSciComp/multiview-reconstruction",
             "title": "Solver efficiency: compress matches",
             "url": "https://github.com/JaneliaSciComp/multiview-reconstruction/pull/115"
+          },
+          {
+            "number": 116,
+            "repo": "JaneliaSciComp/multiview-reconstruction",
+            "title": "TPS Fusion Binning",
+            "url": "https://github.com/JaneliaSciComp/multiview-reconstruction/pull/116"
           }
         ],
         "support_issues": [
@@ -23963,9 +23975,9 @@
           }
         ]
       },
-      "reviewer_prs": 6,
+      "reviewer_prs": 7,
       "support_issues": 126,
-      "total": 133
+      "total": 134
     },
     {
       "component_count": 8,
@@ -25165,7 +25177,7 @@
       "dev_name": "Matthias Arzt",
       "dev_url": "https://imagej.net/people/maarzt",
       "developer_features": 0,
-      "maintainer_releases": 1,
+      "maintainer_releases": 2,
       "popups": {
         "components": [
           {
@@ -25187,16 +25199,13 @@
           {
             "ga": "org.scijava:scijava-plot",
             "url": "https://github.com/scijava/scijava-plot"
-          }
-        ],
-        "reviewer_prs": [
+          },
           {
-            "number": 128,
-            "repo": "juglab/labkit-ui",
-            "title": "Update to pom-scijava 45.1.0",
-            "url": "https://github.com/juglab/labkit-ui/pull/128"
+            "ga": "sc.fiji:labkit-ui",
+            "url": "https://github.com/juglab/labkit-ui"
           }
         ],
+        "reviewer_prs": [],
         "support_issues": [
           {
             "number": 4,
@@ -25614,7 +25623,7 @@
           }
         ]
       },
-      "reviewer_prs": 1,
+      "reviewer_prs": 0,
       "support_issues": 69,
       "total": 71
     },
@@ -26624,12 +26633,18 @@
             "repo": "imagej/ImageJ",
             "title": "Overlays don't show for compressed multi-page tifs",
             "url": "https://github.com/imagej/ImageJ/issues/296"
+          },
+          {
+            "number": 307,
+            "repo": "imagej/ImageJ",
+            "title": "TIFF: wrong colors for planar CMYK, YCbCr and old-style LZW images",
+            "url": "https://github.com/imagej/ImageJ/issues/307"
           }
         ]
       },
       "reviewer_prs": 13,
-      "support_issues": 78,
-      "total": 92
+      "support_issues": 79,
+      "total": 93
     },
     {
       "component_count": 1,
@@ -27215,6 +27230,12 @@
             "url": "https://github.com/trackmate-sc/TrackMate/pull/351"
           },
           {
+            "number": 362,
+            "repo": "trackmate-sc/TrackMate",
+            "title": "Keep at least one worker for feature analyzers",
+            "url": "https://github.com/trackmate-sc/TrackMate/pull/362"
+          },
+          {
             "number": 22,
             "repo": "trackmate-sc/TrackMate-Cellpose",
             "title": "Add pixi support",
@@ -27458,9 +27479,9 @@
           }
         ]
       },
-      "reviewer_prs": 12,
+      "reviewer_prs": 13,
       "support_issues": 35,
-      "total": 71
+      "total": 72
     },
     {
       "component_count": 4,
