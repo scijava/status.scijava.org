@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14 15:25 UTC",
+  "generated": "2026-12-14 22:10 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -2820,7 +2820,7 @@
       "dev_name": "Alessandro Felder",
       "dev_url": "https://github.com/alessandrofelder",
       "developer_features": 17,
-      "maintainer_releases": 0,
+      "maintainer_releases": 3,
       "popups": {
         "components": [
           {
@@ -2966,15 +2966,21 @@
             "url": "https://github.com/bonej-org/BoneJ2/issues/409"
           }
         ],
-        "maintainer_releases": [],
-        "reviewer_prs": [
+        "maintainer_releases": [
           {
-            "number": 432,
-            "repo": "bonej-org/BoneJ2",
-            "title": "Scijava 45.1.0",
-            "url": "https://github.com/bonej-org/BoneJ2/pull/432"
+            "ga": "org.bonej:bonej-ops",
+            "url": "https://github.com/bonej-org/BoneJ2"
+          },
+          {
+            "ga": "org.bonej:bonej-plugins",
+            "url": "https://github.com/bonej-org/BoneJ2"
+          },
+          {
+            "ga": "org.bonej:bonej-utilities",
+            "url": "https://github.com/bonej-org/BoneJ2"
           }
         ],
+        "reviewer_prs": [],
         "support_issues": [
           {
             "number": 164,
@@ -3170,9 +3176,9 @@
           }
         ]
       },
-      "reviewer_prs": 1,
+      "reviewer_prs": 0,
       "support_issues": 32,
-      "total": 54
+      "total": 56
     },
     {
       "component_count": 32,
@@ -25653,7 +25659,7 @@
       "dev_name": "Michael Doube",
       "dev_url": "https://scholars.cityu.edu.hk/en/persons/michael-doube(e2acdf24-d9b3-4a48-a05d-ffcd72e7b758).html",
       "developer_features": 17,
-      "maintainer_releases": 0,
+      "maintainer_releases": 5,
       "popups": {
         "components": [
           {
@@ -25807,15 +25813,29 @@
             "url": "https://github.com/bonej-org/BoneJ2/issues/409"
           }
         ],
-        "maintainer_releases": [],
-        "reviewer_prs": [
+        "maintainer_releases": [
           {
-            "number": 432,
-            "repo": "bonej-org/BoneJ2",
-            "title": "Scijava 45.1.0",
-            "url": "https://github.com/bonej-org/BoneJ2/pull/432"
+            "ga": "org.bonej:bonej-legacy-plugins_",
+            "url": "https://github.com/bonej-org/BoneJ2"
+          },
+          {
+            "ga": "org.bonej:bonej-legacy-util_",
+            "url": "https://github.com/bonej-org/BoneJ2"
+          },
+          {
+            "ga": "org.bonej:bonej-ops",
+            "url": "https://github.com/bonej-org/BoneJ2"
+          },
+          {
+            "ga": "org.bonej:bonej-plugins",
+            "url": "https://github.com/bonej-org/BoneJ2"
+          },
+          {
+            "ga": "org.bonej:bonej-utilities",
+            "url": "https://github.com/bonej-org/BoneJ2"
           }
         ],
+        "reviewer_prs": [],
         "support_issues": [
           {
             "number": 164,
@@ -26011,9 +26031,9 @@
           }
         ]
       },
-      "reviewer_prs": 1,
+      "reviewer_prs": 0,
       "support_issues": 32,
-      "total": 54
+      "total": 58
     },
     {
       "component_count": 1,
