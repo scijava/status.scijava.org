@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13 19:49 UTC",
+  "generated": "2026-12-14 15:25 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -753,6 +753,12 @@
             "repo": "imglib/imglib2",
             "title": "PrimitiveBlockWriter copies primitive arrays into RandomAccessibleInterval",
             "url": "https://github.com/imglib/imglib2/pull/395"
+          },
+          {
+            "number": 396,
+            "repo": "imglib/imglib2",
+            "title": "fix PlanarRandomAccess.move and add RA test",
+            "url": "https://github.com/imglib/imglib2/pull/396"
           },
           {
             "number": 83,
@@ -2708,9 +2714,9 @@
           }
         ]
       },
-      "reviewer_prs": 28,
+      "reviewer_prs": 29,
       "support_issues": 305,
-      "total": 357
+      "total": 358
     },
     {
       "component_count": 8,
@@ -2961,7 +2967,14 @@
           }
         ],
         "maintainer_releases": [],
-        "reviewer_prs": [],
+        "reviewer_prs": [
+          {
+            "number": 432,
+            "repo": "bonej-org/BoneJ2",
+            "title": "Scijava 45.1.0",
+            "url": "https://github.com/bonej-org/BoneJ2/pull/432"
+          }
+        ],
         "support_issues": [
           {
             "number": 164,
@@ -3157,9 +3170,9 @@
           }
         ]
       },
-      "reviewer_prs": 0,
+      "reviewer_prs": 1,
       "support_issues": 32,
-      "total": 53
+      "total": 54
     },
     {
       "component_count": 32,
@@ -3592,6 +3605,12 @@
             "repo": "imglib/imglib2",
             "title": "PrimitiveBlockWriter copies primitive arrays into RandomAccessibleInterval",
             "url": "https://github.com/imglib/imglib2/pull/395"
+          },
+          {
+            "number": 396,
+            "repo": "imglib/imglib2",
+            "title": "fix PlanarRandomAccess.move and add RA test",
+            "url": "https://github.com/imglib/imglib2/pull/396"
           },
           {
             "number": 83,
@@ -5319,9 +5338,9 @@
           }
         ]
       },
-      "reviewer_prs": 44,
+      "reviewer_prs": 45,
       "support_issues": 256,
-      "total": 341
+      "total": 342
     },
     {
       "component_count": 1,
@@ -25789,7 +25808,14 @@
           }
         ],
         "maintainer_releases": [],
-        "reviewer_prs": [],
+        "reviewer_prs": [
+          {
+            "number": 432,
+            "repo": "bonej-org/BoneJ2",
+            "title": "Scijava 45.1.0",
+            "url": "https://github.com/bonej-org/BoneJ2/pull/432"
+          }
+        ],
         "support_issues": [
           {
             "number": 164,
@@ -25985,9 +26011,9 @@
           }
         ]
       },
-      "reviewer_prs": 0,
+      "reviewer_prs": 1,
       "support_issues": 32,
-      "total": 53
+      "total": 54
     },
     {
       "component_count": 1,
@@ -26910,6 +26936,18 @@
             "repo": "morphonets/SNT",
             "title": "Make A* re-trace resumable (saved progress for interrupted runs)",
             "url": "https://github.com/morphonets/SNT/pull/359"
+          },
+          {
+            "number": 360,
+            "repo": "morphonets/SNT",
+            "title": "Build(deps): Bump com.github.haifengl:smile-base from 4.4.0 to 7.4.0",
+            "url": "https://github.com/morphonets/SNT/pull/360"
+          },
+          {
+            "number": 361,
+            "repo": "morphonets/SNT",
+            "title": "Build(deps): Bump smile-core.version from 4.4.0 to 7.4.0",
+            "url": "https://github.com/morphonets/SNT/pull/361"
           }
         ],
         "support_issues": [
@@ -26981,9 +27019,9 @@
           }
         ]
       },
-      "reviewer_prs": 1,
+      "reviewer_prs": 3,
       "support_issues": 11,
-      "total": 20
+      "total": 22
     },
     {
       "component_count": 18,
@@ -31063,6 +31101,12 @@
             "url": "https://github.com/imglib/imglib2/pull/395"
           },
           {
+            "number": 396,
+            "repo": "imglib/imglib2",
+            "title": "fix PlanarRandomAccess.move and add RA test",
+            "url": "https://github.com/imglib/imglib2/pull/396"
+          },
+          {
             "number": 83,
             "repo": "imglib/imglib2-algorithm",
             "title": "Use new imglib2 parallelization approach",
@@ -32308,9 +32352,9 @@
           }
         ]
       },
-      "reviewer_prs": 37,
+      "reviewer_prs": 38,
       "support_issues": 178,
-      "total": 239
+      "total": 240
     }
   ]
 }
