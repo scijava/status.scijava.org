@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14 22:10 UTC",
+  "generated": "2026-12-16 00:59 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -8191,7 +8191,7 @@
       "dev_name": "Curtis Rueden",
       "dev_url": "https://imagej.net/people/ctrueden",
       "developer_features": 107,
-      "maintainer_releases": 192,
+      "maintainer_releases": 191,
       "popups": {
         "components": [
           {
@@ -10489,10 +10489,6 @@
           {
             "ga": "net.imglib2:imglib2-imglyb",
             "url": "https://github.com/imglib/imglib2-imglyb"
-          },
-          {
-            "ga": "net.imglib2:imglib2-mesh",
-            "url": "https://github.com/imglib/imglib2-mesh"
           },
           {
             "ga": "net.imglib2:imglib2-realtransform",
@@ -20203,11 +20199,17 @@
             "repo": "fiji/fiji",
             "title": "Inconsistent behavior when clicking on Apply in the Brightness and Contrast window depending on image type",
             "url": "https://github.com/fiji/fiji/issues/438"
+          },
+          {
+            "number": 440,
+            "repo": "fiji/fiji",
+            "title": "Proposal: Support musl-based Linux distributions (e.g. Alpine Linux)",
+            "url": "https://github.com/fiji/fiji/issues/440"
           }
         ]
       },
       "reviewer_prs": 73,
-      "support_issues": 1440,
+      "support_issues": 1441,
       "total": 1928
     },
     {
@@ -24901,7 +24903,7 @@
       "dev_name": "Kyle Harrington",
       "dev_url": "https://imagej.net/User:Kharrington",
       "developer_features": 6,
-      "maintainer_releases": 3,
+      "maintainer_releases": 2,
       "popups": {
         "components": [
           {
@@ -24968,10 +24970,6 @@
           {
             "ga": "net.imagej:imagej-mesh-io",
             "url": "https://github.com/imagej/imagej-mesh-io"
-          },
-          {
-            "ga": "net.imglib2:imglib2-mesh",
-            "url": "https://github.com/imglib/imglib2-mesh"
           }
         ],
         "reviewer_prs": [
@@ -25071,7 +25069,7 @@
       },
       "reviewer_prs": 2,
       "support_issues": 13,
-      "total": 24
+      "total": 23
     },
     {
       "component_count": 5,
@@ -27050,7 +27048,7 @@
       "dev_name": "Jean-Yves Tinevez",
       "dev_url": "https://imagej.net/people/tinevez",
       "developer_features": 6,
-      "maintainer_releases": 16,
+      "maintainer_releases": 15,
       "popups": {
         "components": [
           {
@@ -27179,10 +27177,6 @@
           }
         ],
         "maintainer_releases": [
-          {
-            "ga": "net.imglib2:imglib2-mesh",
-            "url": "https://github.com/imglib/imglib2-mesh"
-          },
           {
             "ga": "sc.fiji:Arrow_",
             "url": "https://github.com/fiji/Arrow"
@@ -27539,7 +27533,7 @@
       },
       "reviewer_prs": 13,
       "support_issues": 35,
-      "total": 72
+      "total": 71
     },
     {
       "component_count": 4,
@@ -30857,7 +30851,7 @@
       "dev_name": "Tobias Pietzsch",
       "dev_url": "https://imagej.net/User:tpietzsch",
       "developer_features": 8,
-      "maintainer_releases": 14,
+      "maintainer_releases": 13,
       "popups": {
         "components": [
           {
@@ -31041,10 +31035,6 @@
           {
             "ga": "net.imglib2:imglib2-imagej",
             "url": "https://github.com/imglib/imglib2-imagej"
-          },
-          {
-            "ga": "net.imglib2:imglib2-mesh",
-            "url": "https://github.com/imglib/imglib2-mesh"
           },
           {
             "ga": "net.imglib2:imglib2-realtransform",
@@ -32374,7 +32364,7 @@
       },
       "reviewer_prs": 38,
       "support_issues": 178,
-      "total": 240
+      "total": 239
     }
   ]
 }
