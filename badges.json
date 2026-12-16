@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T00:59:24Z",
+  "generated": "2026-12-16T15:55:04Z",
   "repos": {
     "JaneliaSciComp/BigStitcher": {
       "title": "build - passing",
@@ -506,7 +506,7 @@
       "workflow": "build.yml"
     },
     "imagej/imagej2": {
-      "title": "build - passing",
+      "title": "Build and test - passing",
       "workflow": "build.yml"
     },
     "imagej/op-finder": {
@@ -570,7 +570,7 @@
       "workflow": "build.yml"
     },
     "mobie/mobie-viewer-fiji": {
-      "title": "build - failing",
+      "title": "build - passing",
       "workflow": "build.yml"
     },
     "morphonets/SNT": {

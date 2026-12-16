@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16 00:59 UTC",
+  "generated": "2026-12-16 15:55 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -11157,6 +11157,12 @@
             "url": "https://github.com/imagej/imagej2/pull/320"
           },
           {
+            "number": 321,
+            "repo": "imagej/imagej2",
+            "title": "Migrate ImageJ2 builds, tests, and CI to Elide",
+            "url": "https://github.com/imagej/imagej2/pull/321"
+          },
+          {
             "number": 176,
             "repo": "imagej/imagej-legacy",
             "title": "Add line ROI rotation and translation sample",
@@ -20208,9 +20214,9 @@
           }
         ]
       },
-      "reviewer_prs": 73,
+      "reviewer_prs": 74,
       "support_issues": 1441,
-      "total": 1928
+      "total": 1929
     },
     {
       "component_count": 1,
@@ -21973,6 +21979,12 @@
             "url": "https://github.com/imagej/imagej2/pull/320"
           },
           {
+            "number": 321,
+            "repo": "imagej/imagej2",
+            "title": "Migrate ImageJ2 builds, tests, and CI to Elide",
+            "url": "https://github.com/imagej/imagej2/pull/321"
+          },
+          {
             "number": 286,
             "repo": "scijava/scijava",
             "title": "New installation docs: First cut",
@@ -23164,9 +23176,9 @@
           }
         ]
       },
-      "reviewer_prs": 6,
+      "reviewer_prs": 7,
       "support_issues": 194,
-      "total": 205
+      "total": 206
     },
     {
       "component_count": 3,
@@ -26948,26 +26960,7 @@
             "url": "https://github.com/morphonets/SNT"
           }
         ],
-        "reviewer_prs": [
-          {
-            "number": 359,
-            "repo": "morphonets/SNT",
-            "title": "Make A* re-trace resumable (saved progress for interrupted runs)",
-            "url": "https://github.com/morphonets/SNT/pull/359"
-          },
-          {
-            "number": 360,
-            "repo": "morphonets/SNT",
-            "title": "Build(deps): Bump com.github.haifengl:smile-base from 4.4.0 to 7.4.0",
-            "url": "https://github.com/morphonets/SNT/pull/360"
-          },
-          {
-            "number": 361,
-            "repo": "morphonets/SNT",
-            "title": "Build(deps): Bump smile-core.version from 4.4.0 to 7.4.0",
-            "url": "https://github.com/morphonets/SNT/pull/361"
-          }
-        ],
+        "reviewer_prs": [],
         "support_issues": [
           {
             "number": 75,
@@ -27037,9 +27030,9 @@
           }
         ]
       },
-      "reviewer_prs": 3,
+      "reviewer_prs": 0,
       "support_issues": 11,
-      "total": 22
+      "total": 19
     },
     {
       "component_count": 18,
