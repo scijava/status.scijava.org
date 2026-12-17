@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16 15:55 UTC",
+  "generated": "2026-12-17 11:32 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -3187,7 +3187,7 @@
       "dev_name": "Stephan Saalfeld",
       "dev_url": "https://imagej.net/User:Saalfeld",
       "developer_features": 18,
-      "maintainer_releases": 19,
+      "maintainer_releases": 21,
       "popups": {
         "components": [
           {
@@ -3495,6 +3495,14 @@
           {
             "ga": "net.imglib2:imglib2-roi",
             "url": "https://github.com/imglib/imglib2-roi"
+          },
+          {
+            "ga": "org.janelia.saalfeldlab:n5-blosc",
+            "url": "https://github.com/saalfeldlab/n5-blosc"
+          },
+          {
+            "ga": "org.janelia.saalfeldlab:n5-universe",
+            "url": "https://github.com/saalfeldlab/n5-universe"
           },
           {
             "ga": "sc.fiji:T2-NIT",
@@ -5346,7 +5354,7 @@
       },
       "reviewer_prs": 45,
       "support_issues": 256,
-      "total": 342
+      "total": 344
     },
     {
       "component_count": 1,
@@ -6995,7 +7003,7 @@
       "dev_name": "John Bogovic",
       "dev_url": "https://imagej.net/User:Bogovic",
       "developer_features": 10,
-      "maintainer_releases": 2,
+      "maintainer_releases": 3,
       "popups": {
         "components": [
           {
@@ -7110,6 +7118,10 @@
           {
             "ga": "jitk:jitk-tps",
             "url": "https://github.com/saalfeldlab/jitk-tps"
+          },
+          {
+            "ga": "org.janelia.saalfeldlab:n5-universe",
+            "url": "https://github.com/saalfeldlab/n5-universe"
           },
           {
             "ga": "sc.fiji:bigwarp_fiji",
@@ -7885,7 +7897,7 @@
       },
       "reviewer_prs": 18,
       "support_issues": 109,
-      "total": 139
+      "total": 140
     },
     {
       "component_count": 6,
@@ -11155,12 +11167,6 @@
             "repo": "imagej/imagej2",
             "title": "Add auditable spatial transform field Op",
             "url": "https://github.com/imagej/imagej2/pull/320"
-          },
-          {
-            "number": 321,
-            "repo": "imagej/imagej2",
-            "title": "Migrate ImageJ2 builds, tests, and CI to Elide",
-            "url": "https://github.com/imagej/imagej2/pull/321"
           },
           {
             "number": 176,
@@ -20214,9 +20220,9 @@
           }
         ]
       },
-      "reviewer_prs": 74,
+      "reviewer_prs": 73,
       "support_issues": 1441,
-      "total": 1929
+      "total": 1928
     },
     {
       "component_count": 1,
@@ -21979,12 +21985,6 @@
             "url": "https://github.com/imagej/imagej2/pull/320"
           },
           {
-            "number": 321,
-            "repo": "imagej/imagej2",
-            "title": "Migrate ImageJ2 builds, tests, and CI to Elide",
-            "url": "https://github.com/imagej/imagej2/pull/321"
-          },
-          {
             "number": 286,
             "repo": "scijava/scijava",
             "title": "New installation docs: First cut",
@@ -23176,9 +23176,9 @@
           }
         ]
       },
-      "reviewer_prs": 7,
+      "reviewer_prs": 6,
       "support_issues": 194,
-      "total": 206
+      "total": 205
     },
     {
       "component_count": 3,
