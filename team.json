@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17 11:32 UTC",
+  "generated": "2026-12-18 11:03 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -8203,7 +8203,7 @@
       "dev_name": "Curtis Rueden",
       "dev_url": "https://imagej.net/people/ctrueden",
       "developer_features": 107,
-      "maintainer_releases": 191,
+      "maintainer_releases": 189,
       "popups": {
         "components": [
           {
@@ -10515,10 +10515,6 @@
             "url": "https://github.com/fiji/H5J_Loader_Plugin"
           },
           {
-            "ga": "org.morphonets:SNT",
-            "url": "https://github.com/morphonets/SNT"
-          },
-          {
             "ga": "org.scijava:app-launcher",
             "url": "https://github.com/scijava/app-launcher"
           },
@@ -11031,10 +11027,6 @@
             "url": "https://github.com/fiji/TopoJ"
           },
           {
-            "ga": "sc.fiji:TrackMate",
-            "url": "https://github.com/trackmate-sc/TrackMate"
-          },
-          {
             "ga": "sc.fiji:Trainable_Segmentation",
             "url": "https://github.com/fiji/Trainable_Segmentation"
           },
@@ -11497,6 +11489,12 @@
             "repo": "scijava/scijava-common",
             "title": "Fix JavaFX + AWT EDT macOS deadlocks",
             "url": "https://github.com/scijava/scijava-common/pull/489"
+          },
+          {
+            "number": 493,
+            "repo": "scijava/scijava-common",
+            "title": "Preserve wrapped byte arrays on in-place bulk writes",
+            "url": "https://github.com/scijava/scijava-common/pull/493"
           },
           {
             "number": 4,
@@ -20220,9 +20218,9 @@
           }
         ]
       },
-      "reviewer_prs": 73,
+      "reviewer_prs": 74,
       "support_issues": 1441,
-      "total": 1928
+      "total": 1927
     },
     {
       "component_count": 1,
@@ -26892,7 +26890,7 @@
       "dev_name": "Tiago Ferreira",
       "dev_url": "https://imagej.net/people/tferr",
       "developer_features": 6,
-      "maintainer_releases": 1,
+      "maintainer_releases": 0,
       "popups": {
         "components": [
           {
@@ -26954,12 +26952,7 @@
             "url": "https://github.com/morphonets/SNT/issues/266"
           }
         ],
-        "maintainer_releases": [
-          {
-            "ga": "org.morphonets:SNT",
-            "url": "https://github.com/morphonets/SNT"
-          }
-        ],
+        "maintainer_releases": [],
         "reviewer_prs": [],
         "support_issues": [
           {
@@ -27032,7 +27025,7 @@
       },
       "reviewer_prs": 0,
       "support_issues": 11,
-      "total": 19
+      "total": 18
     },
     {
       "component_count": 18,
@@ -27041,7 +27034,7 @@
       "dev_name": "Jean-Yves Tinevez",
       "dev_url": "https://imagej.net/people/tinevez",
       "developer_features": 6,
-      "maintainer_releases": 15,
+      "maintainer_releases": 14,
       "popups": {
         "components": [
           {
@@ -27201,10 +27194,6 @@
           {
             "ga": "sc.fiji:Stack_Manipulation",
             "url": "https://github.com/fiji/Stack_Manipulation"
-          },
-          {
-            "ga": "sc.fiji:TrackMate",
-            "url": "https://github.com/trackmate-sc/TrackMate"
           },
           {
             "ga": "sc.fiji:TrackMate-CSVImporter",
@@ -27526,7 +27515,7 @@
       },
       "reviewer_prs": 13,
       "support_issues": 35,
-      "total": 71
+      "total": 70
     },
     {
       "component_count": 4,
