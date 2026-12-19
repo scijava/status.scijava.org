@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18 11:03 UTC",
+  "generated": "2026-12-19 10:34 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -3573,6 +3573,12 @@
             "url": "https://github.com/axtimwalde/mpicbg/pull/89"
           },
           {
+            "number": 90,
+            "repo": "axtimwalde/mpicbg",
+            "title": "Fix/springmesh concurrent",
+            "url": "https://github.com/axtimwalde/mpicbg/pull/90"
+          },
+          {
             "number": 213,
             "repo": "imglib/imglib2",
             "title": "Lanczos range",
@@ -3799,6 +3805,18 @@
             "repo": "trakem2/TrakEM2",
             "title": "Block Alignment Test Parameters in Trakem",
             "url": "https://github.com/trakem2/TrakEM2/pull/6"
+          },
+          {
+            "number": 41,
+            "repo": "trakem2/TrakEM2",
+            "title": "Fix/elastic alignment bugs",
+            "url": "https://github.com/trakem2/TrakEM2/pull/41"
+          },
+          {
+            "number": 42,
+            "repo": "trakem2/TrakEM2",
+            "title": "Fix/elastic alignment speed",
+            "url": "https://github.com/trakem2/TrakEM2/pull/42"
           },
           {
             "number": 133,
@@ -5352,9 +5370,9 @@
           }
         ]
       },
-      "reviewer_prs": 45,
+      "reviewer_prs": 48,
       "support_issues": 256,
-      "total": 344
+      "total": 347
     },
     {
       "component_count": 1,
