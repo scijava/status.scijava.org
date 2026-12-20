@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19 10:34 UTC",
+  "generated": "2026-12-20 10:41 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -3819,6 +3819,36 @@
             "url": "https://github.com/trakem2/TrakEM2/pull/42"
           },
           {
+            "number": 43,
+            "repo": "trakem2/TrakEM2",
+            "title": "Fix/bogus last save",
+            "url": "https://github.com/trakem2/TrakEM2/pull/43"
+          },
+          {
+            "number": 44,
+            "repo": "trakem2/TrakEM2",
+            "title": "Fix/parallel xml ct loading",
+            "url": "https://github.com/trakem2/TrakEM2/pull/44"
+          },
+          {
+            "number": 45,
+            "repo": "trakem2/TrakEM2",
+            "title": "Fix/select all layers button",
+            "url": "https://github.com/trakem2/TrakEM2/pull/45"
+          },
+          {
+            "number": 46,
+            "repo": "trakem2/TrakEM2",
+            "title": "Fix/release memory on close",
+            "url": "https://github.com/trakem2/TrakEM2/pull/46"
+          },
+          {
+            "number": 47,
+            "repo": "trakem2/TrakEM2",
+            "title": "Fix/layer browsing speed",
+            "url": "https://github.com/trakem2/TrakEM2/pull/47"
+          },
+          {
             "number": 133,
             "repo": "saalfeldlab/bigwarp",
             "title": "WIP: switch from IJ1 plugins to IJ2 plugins",
@@ -5370,9 +5400,9 @@
           }
         ]
       },
-      "reviewer_prs": 48,
+      "reviewer_prs": 53,
       "support_issues": 256,
-      "total": 347
+      "total": 352
     },
     {
       "component_count": 1,
@@ -27470,6 +27500,12 @@
             "url": "https://github.com/trackmate-sc/TrackMate/issues/343"
           },
           {
+            "number": 363,
+            "repo": "trackmate-sc/TrackMate",
+            "title": "Improving performance of repeated segment scans in LAP tracking",
+            "url": "https://github.com/trackmate-sc/TrackMate/issues/363"
+          },
+          {
             "number": 3,
             "repo": "trackmate-sc/TrackMate-CSVImporter",
             "title": "Can't read CSV file outputted from ThunderSTORM",
@@ -27532,8 +27568,8 @@
         ]
       },
       "reviewer_prs": 13,
-      "support_issues": 35,
-      "total": 70
+      "support_issues": 36,
+      "total": 71
     },
     {
       "component_count": 4,
