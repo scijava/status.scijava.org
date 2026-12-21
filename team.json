@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20 10:41 UTC",
+  "generated": "2026-12-21 12:48 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -222,6 +222,12 @@
             "repo": "mobie/mobie-io",
             "title": "Fix CI: point tests at reachable test data",
             "url": "https://github.com/mobie/mobie-io/pull/189"
+          },
+          {
+            "number": 192,
+            "repo": "mobie/mobie-io",
+            "title": "Accept OMERO colors with a leading '#'",
+            "url": "https://github.com/mobie/mobie-io/pull/192"
           }
         ],
         "support_issues": [
@@ -473,9 +479,9 @@
           }
         ]
       },
-      "reviewer_prs": 1,
+      "reviewer_prs": 2,
       "support_issues": 41,
-      "total": 54
+      "total": 55
     },
     {
       "component_count": 1,
@@ -3849,6 +3855,18 @@
             "url": "https://github.com/trakem2/TrakEM2/pull/47"
           },
           {
+            "number": 48,
+            "repo": "trakem2/TrakEM2",
+            "title": "Fix/batch preload",
+            "url": "https://github.com/trakem2/TrakEM2/pull/48"
+          },
+          {
+            "number": 49,
+            "repo": "trakem2/TrakEM2",
+            "title": "Fix/coalesce layer gui updates",
+            "url": "https://github.com/trakem2/TrakEM2/pull/49"
+          },
+          {
             "number": 133,
             "repo": "saalfeldlab/bigwarp",
             "title": "WIP: switch from IJ1 plugins to IJ2 plugins",
@@ -5400,9 +5418,9 @@
           }
         ]
       },
-      "reviewer_prs": 53,
+      "reviewer_prs": 55,
       "support_issues": 256,
-      "total": 352
+      "total": 354
     },
     {
       "component_count": 1,
@@ -27001,7 +27019,14 @@
           }
         ],
         "maintainer_releases": [],
-        "reviewer_prs": [],
+        "reviewer_prs": [
+          {
+            "number": 363,
+            "repo": "morphonets/SNT",
+            "title": "Build(deps): Bump logback.version from 1.6.8 to 1.6.10",
+            "url": "https://github.com/morphonets/SNT/pull/363"
+          }
+        ],
         "support_issues": [
           {
             "number": 75,
@@ -27071,9 +27096,9 @@
           }
         ]
       },
-      "reviewer_prs": 0,
+      "reviewer_prs": 1,
       "support_issues": 11,
-      "total": 18
+      "total": 19
     },
     {
       "component_count": 18,
@@ -28612,6 +28637,12 @@
             "repo": "mobie/mobie-io",
             "title": "Fix CI: point tests at reachable test data",
             "url": "https://github.com/mobie/mobie-io/pull/189"
+          },
+          {
+            "number": 192,
+            "repo": "mobie/mobie-io",
+            "title": "Accept OMERO colors with a leading '#'",
+            "url": "https://github.com/mobie/mobie-io/pull/192"
           },
           {
             "number": 416,
@@ -30789,9 +30820,9 @@
           }
         ]
       },
-      "reviewer_prs": 4,
+      "reviewer_prs": 5,
       "support_issues": 359,
-      "total": 531
+      "total": 532
     },
     {
       "component_count": 1,

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T10:41:20Z",
+  "generated": "2026-12-21T12:48:37Z",
   "repos": {
     "JaneliaSciComp/BigStitcher": {
       "title": "build - passing",
@@ -598,11 +598,11 @@
       "workflow": "maven.yml"
     },
     "ome/omero-blitz": {
-      "title": "Gradle - passing",
+      "title": "Gradle - failing",
       "workflow": "gradle.yml"
     },
     "ome/omero-common": {
-      "title": "Gradle - passing",
+      "title": "Gradle - failing",
       "workflow": "gradle.yml"
     },
     "ome/omero-dsl-plugin": {
@@ -610,23 +610,23 @@
       "workflow": "gradle.yml"
     },
     "ome/omero-gateway-java": {
-      "title": "Gradle - passing",
+      "title": "Gradle - failing",
       "workflow": "gradle.yml"
     },
     "ome/omero-model": {
-      "title": "Gradle - passing",
+      "title": "Gradle - failing",
       "workflow": "gradle.yml"
     },
     "ome/omero-renderer": {
-      "title": "Gradle - passing",
+      "title": "Gradle - failing",
       "workflow": "gradle.yml"
     },
     "ome/omero-romio": {
-      "title": "Gradle - passing",
+      "title": "Gradle - failing",
       "workflow": "gradle.yml"
     },
     "ome/omero-server": {
-      "title": "Gradle - passing",
+      "title": "Gradle - failing",
       "workflow": "gradle.yml"
     },
     "saalfeldlab/bigwarp": {
