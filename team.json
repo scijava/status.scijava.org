@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21 12:48 UTC",
+  "generated": "2026-12-22 12:30 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -515,7 +515,7 @@
       "dev_name": "Stephan Preibisch",
       "dev_url": "https://imagej.net/User:StephanP",
       "developer_features": 9,
-      "maintainer_releases": 13,
+      "maintainer_releases": 12,
       "popups": {
         "components": [
           {
@@ -659,10 +659,6 @@
         ],
         "maintainer_releases": [
           {
-            "ga": "net.imglib2:imglib2",
-            "url": "https://github.com/imglib/imglib2"
-          },
-          {
             "ga": "net.imglib2:imglib2-algorithm",
             "url": "https://github.com/imglib/imglib2-algorithm"
           },
@@ -753,12 +749,6 @@
             "repo": "imglib/imglib2",
             "title": "ImgViewTest: add missing @Test annotation",
             "url": "https://github.com/imglib/imglib2/pull/394"
-          },
-          {
-            "number": 395,
-            "repo": "imglib/imglib2",
-            "title": "PrimitiveBlockWriter copies primitive arrays into RandomAccessibleInterval",
-            "url": "https://github.com/imglib/imglib2/pull/395"
           },
           {
             "number": 396,
@@ -2720,9 +2710,9 @@
           }
         ]
       },
-      "reviewer_prs": 29,
+      "reviewer_prs": 28,
       "support_issues": 305,
-      "total": 358
+      "total": 356
     },
     {
       "component_count": 8,
@@ -3193,7 +3183,7 @@
       "dev_name": "Stephan Saalfeld",
       "dev_url": "https://imagej.net/User:Saalfeld",
       "developer_features": 18,
-      "maintainer_releases": 21,
+      "maintainer_releases": 20,
       "popups": {
         "components": [
           {
@@ -3467,10 +3457,6 @@
             "url": "https://github.com/saalfeldlab/jitk-tps"
           },
           {
-            "ga": "net.imglib2:imglib2",
-            "url": "https://github.com/imglib/imglib2"
-          },
-          {
             "ga": "net.imglib2:imglib2-algorithm",
             "url": "https://github.com/imglib/imglib2-algorithm"
           },
@@ -3625,12 +3611,6 @@
             "repo": "imglib/imglib2",
             "title": "ImgViewTest: add missing @Test annotation",
             "url": "https://github.com/imglib/imglib2/pull/394"
-          },
-          {
-            "number": 395,
-            "repo": "imglib/imglib2",
-            "title": "PrimitiveBlockWriter copies primitive arrays into RandomAccessibleInterval",
-            "url": "https://github.com/imglib/imglib2/pull/395"
           },
           {
             "number": 396,
@@ -3865,6 +3845,18 @@
             "repo": "trakem2/TrakEM2",
             "title": "Fix/coalesce layer gui updates",
             "url": "https://github.com/trakem2/TrakEM2/pull/49"
+          },
+          {
+            "number": 53,
+            "repo": "trakem2/TrakEM2",
+            "title": "Fix/alignment image cache threads",
+            "url": "https://github.com/trakem2/TrakEM2/pull/53"
+          },
+          {
+            "number": 54,
+            "repo": "trakem2/TrakEM2",
+            "title": "Fix/loader fetch",
+            "url": "https://github.com/trakem2/TrakEM2/pull/54"
           },
           {
             "number": 133,
@@ -5418,7 +5410,7 @@
           }
         ]
       },
-      "reviewer_prs": 55,
+      "reviewer_prs": 56,
       "support_issues": 256,
       "total": 354
     },
@@ -8269,7 +8261,7 @@
       "dev_name": "Curtis Rueden",
       "dev_url": "https://imagej.net/people/ctrueden",
       "developer_features": 107,
-      "maintainer_releases": 189,
+      "maintainer_releases": 188,
       "popups": {
         "components": [
           {
@@ -10539,10 +10531,6 @@
           {
             "ga": "net.imagej:op-finder",
             "url": "https://github.com/imagej/op-finder"
-          },
-          {
-            "ga": "net.imglib2:imglib2",
-            "url": "https://github.com/imglib/imglib2"
           },
           {
             "ga": "net.imglib2:imglib2-algorithm",
@@ -20286,7 +20274,7 @@
       },
       "reviewer_prs": 74,
       "support_issues": 1441,
-      "total": 1927
+      "total": 1926
     },
     {
       "component_count": 1,
@@ -30918,7 +30906,7 @@
       "dev_name": "Tobias Pietzsch",
       "dev_url": "https://imagej.net/User:tpietzsch",
       "developer_features": 8,
-      "maintainer_releases": 13,
+      "maintainer_releases": 12,
       "popups": {
         "components": [
           {
@@ -31076,10 +31064,6 @@
         ],
         "maintainer_releases": [
           {
-            "ga": "net.imglib2:imglib2",
-            "url": "https://github.com/imglib/imglib2"
-          },
-          {
             "ga": "net.imglib2:imglib2-algorithm",
             "url": "https://github.com/imglib/imglib2-algorithm"
           },
@@ -31170,12 +31154,6 @@
             "repo": "imglib/imglib2",
             "title": "ImgViewTest: add missing @Test annotation",
             "url": "https://github.com/imglib/imglib2/pull/394"
-          },
-          {
-            "number": 395,
-            "repo": "imglib/imglib2",
-            "title": "PrimitiveBlockWriter copies primitive arrays into RandomAccessibleInterval",
-            "url": "https://github.com/imglib/imglib2/pull/395"
           },
           {
             "number": 396,
@@ -32386,12 +32364,6 @@
             "url": "https://github.com/bigdataviewer/bigdataviewer-core/issues/225"
           },
           {
-            "number": 227,
-            "repo": "bigdataviewer/bigdataviewer-core",
-            "title": "Get the `BdvHandle` (or `BigDataViewer`) that owns a `ViewerPanel`?",
-            "url": "https://github.com/bigdataviewer/bigdataviewer-core/issues/227"
-          },
-          {
             "number": 5,
             "repo": "bigdataviewer/bigdataviewer-server",
             "title": "reference guide for implementing a bigdata server",
@@ -32429,9 +32401,9 @@
           }
         ]
       },
-      "reviewer_prs": 38,
-      "support_issues": 178,
-      "total": 239
+      "reviewer_prs": 37,
+      "support_issues": 177,
+      "total": 236
     }
   ]
 }
