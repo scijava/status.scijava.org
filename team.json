@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25 12:00 UTC",
+  "generated": "2026-12-26 11:32 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -26255,6 +26255,12 @@
             "repo": "imagej/ImageJ",
             "title": "Linux: image windows can't grow past the primary monitor's size",
             "url": "https://github.com/imagej/ImageJ/pull/303"
+          },
+          {
+            "number": 311,
+            "repo": "imagej/ImageJ",
+            "title": "Updates for security ",
+            "url": "https://github.com/imagej/ImageJ/pull/311"
           }
         ],
         "support_issues": [
@@ -26734,9 +26740,9 @@
           }
         ]
       },
-      "reviewer_prs": 13,
+      "reviewer_prs": 14,
       "support_issues": 79,
-      "total": 93
+      "total": 94
     },
     {
       "component_count": 1,
