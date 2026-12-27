@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T11:32:26Z",
+  "generated": "2026-12-27T11:40:39Z",
   "repos": {
     "JaneliaSciComp/BigStitcher": {
       "title": "build - passing",
@@ -586,7 +586,7 @@
       "workflow": "maven.yml"
     },
     "ome/ome-metakit": {
-      "title": "Maven - passing",
+      "title": "Maven - failing",
       "workflow": "maven.yml"
     },
     "ome/ome-model": {
@@ -594,7 +594,7 @@
       "workflow": "maven.yml"
     },
     "ome/ome-poi": {
-      "title": "Maven - passing",
+      "title": "Maven - failing",
       "workflow": "maven.yml"
     },
     "ome/omero-blitz": {
@@ -750,7 +750,7 @@
       "workflow": "build.yml"
     },
     "scijava/scijava-desktop": {
-      "title": "build - passing",
+      "title": "build - no status",
       "workflow": "build.yml"
     },
     "scijava/scijava-grab": {
