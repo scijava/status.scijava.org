@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29 01:36 UTC",
+  "generated": "2026-12-29 13:24 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -24146,12 +24146,6 @@
             "repo": "fiji/Skeletonize3D",
             "title": "Add medial surface mode",
             "url": "https://github.com/fiji/Skeletonize3D/pull/5"
-          },
-          {
-            "number": 80,
-            "repo": "fiji/Trainable_Segmentation",
-            "title": "Saving and loading of sample ROIs and allow for easier trace editing",
-            "url": "https://github.com/fiji/Trainable_Segmentation/pull/80"
           }
         ],
         "support_issues": [
@@ -24577,9 +24571,9 @@
           }
         ]
       },
-      "reviewer_prs": 2,
+      "reviewer_prs": 1,
       "support_issues": 70,
-      "total": 81
+      "total": 80
     },
     {
       "component_count": 3,
