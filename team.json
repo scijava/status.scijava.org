@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 12:39 UTC",
+  "generated": "2026-12-31 12:57 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -26227,12 +26227,6 @@
             "url": "https://github.com/imagej/ImageJ/pull/299"
           },
           {
-            "number": 300,
-            "repo": "imagej/ImageJ",
-            "title": "Unify metadata path between uncompressed and compressed",
-            "url": "https://github.com/imagej/ImageJ/pull/300"
-          },
-          {
             "number": 301,
             "repo": "imagej/ImageJ",
             "title": "Fix .raw files being detected as text or other formats",
@@ -26734,9 +26728,9 @@
           }
         ]
       },
-      "reviewer_prs": 14,
+      "reviewer_prs": 13,
       "support_issues": 79,
-      "total": 94
+      "total": 93
     },
     {
       "component_count": 1,
