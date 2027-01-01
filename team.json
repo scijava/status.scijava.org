@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31 12:57 UTC",
+  "generated": "2027-01-01 13:29 UTC",
   "rows": [
     {
       "component_count": 1,
@@ -20257,12 +20257,18 @@
             "repo": "fiji/fiji",
             "title": "Proposal: Support musl-based Linux distributions (e.g. Alpine Linux)",
             "url": "https://github.com/fiji/fiji/issues/440"
+          },
+          {
+            "number": 442,
+            "repo": "fiji/fiji",
+            "title": "Add flake.nix to simplify distribution and development?",
+            "url": "https://github.com/fiji/fiji/issues/442"
           }
         ]
       },
       "reviewer_prs": 74,
-      "support_issues": 1441,
-      "total": 1925
+      "support_issues": 1442,
+      "total": 1926
     },
     {
       "component_count": 1,
